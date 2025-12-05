@@ -1,0 +1,2226 @@
+[
+    {
+  "id": "tema1",
+  "title": "Fundamentos de la Administración",
+  "blocks": [
+    {
+      "type": "text",
+      "content": "Conceptos básicos que constituyen la base de la administración: eficacia, eficiencia, productividad y el rol del gerente en las organizaciones."
+    },
+    {
+      "type": "definition",
+      "term": "Eficacia",
+      "content": "Grado en que se alcanzan los objetivos planteados. Mide el logro de metas sin considerar cuántos recursos se usaron."
+    },
+    {
+      "type": "definition",
+      "term": "Eficiencia",
+      "content": "Relación entre los resultados obtenidos y los recursos utilizados: lograr los objetivos con la menor cantidad posible de recursos (tiempo, dinero, esfuerzo)."
+    },
+    {
+      "type": "definition",
+      "term": "Productividad",
+      "content": "Relación entre outputs e inputs. Mide cuántos bienes o servicios se obtienen por unidad de recurso empleada."
+    },
+    {
+      "type": "list",
+      "content": [
+        "Eficacia = ¿Se cumplió el objetivo?",
+        "Eficiencia = ¿Se hizo bien con los recursos correctos?",
+        "Productividad = Outputs / Inputs"
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Confusión frecuente en exámenes: eficacia ≠ eficiencia. Ser eficaz no garantiza eficiencia y viceversa."
+    },
+    {
+      "type": "text",
+      "content": "La administración busca que las organizaciones sean a la vez eficaces (alcancen sus metas) y eficientes (usando bien sus recursos)."
+    },
+    {
+      "type": "definition",
+      "term": "Administración",
+      "content": "Proceso de coordinar y supervisar actividades de trabajo eficientemente y con eficacia, mediante otras personas o a través de ellas, para alcanzar objetivos organizacionales."
+    },
+    {
+      "type": "collapsible",
+      "title": "Funciones del gerente (Proceso administrativo)",
+      "content": [
+        "Planeación: definir objetivos y trazar planes para alcanzarlos.",
+        "Organización: estructurar recursos y asignar responsabilidades.",
+        "Dirección: liderar, motivar y coordinar al personal.",
+        "Control: medir, comparar y corregir desviaciones."
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Gerente",
+      "content": "Persona encargada de coordinar y supervisar el trabajo de otros para alcanzar los objetivos de la organización."
+    },
+    {
+      "type": "list",
+      "content": [
+        "Habilidades técnicas: dominio de procedimientos y métodos (critica en primera línea).",
+        "Habilidades humanas: capacidad para trabajar con otras personas (importante en todos los niveles).",
+        "Habilidades conceptuales: visión global y pensamiento estratégico (clave en nivel alto)."
+      ]
+    },
+    {
+      "type": "collapsible",
+      "title": "Niveles gerenciales y foco principal",
+      "content": [
+        "Primera línea: supervisan operarios y tareas; destacan habilidades técnicas.",
+        "Nivel medio: coordinan supervisores y traducen estrategia en acciones; destacan habilidades humanas.",
+        "Nivel alto: fijan la dirección estratégica y toman decisiones que afectan toda la organización; destacan habilidades conceptuales."
+      ]
+    },
+    {
+      "type": "collapsible",
+      "title": "Roles gerenciales (Mintzberg) — resumen",
+      "content": [
+        "Interpersonales: representante, líder y enlace.",
+        "Informativos: monitor, difusor y portavoz.",
+        "Decisorios: emprendedor, manejador de problemas, asignador de recursos y negociador."
+      ]
+    },
+    {
+      "type": "example",
+      "content": "Ejemplo: Un gerente de planta (primera línea) debe conocer el proceso productivo (habilidad técnica), mediar entre operarios (habilidad humana) y reportar resultados a gerencia media."
+    },
+    {
+      "type": "text",
+      "content": "En exámenes suelen preguntar definiciones claras (eficacia/eficiencia/productividad), funciones del proceso administrativo y distinguir niveles gerenciales y roles de Mintzberg. Aprendé ejemplos concretos para conectar teoría con práctica."
+    },
+    {
+      "type": "tip",
+      "content": "Tip de estudio: memoriza la diferencia eficacia/eficiencia/productividad con ejemplos simples (ventas cumplidas vs. recursos usados vs. ratio output/input)."
+    }
+  ]
+}
+,
+{
+  "id": "tema2",
+  "title": "Organización y Enfoque Sistémico",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "Una organización es un sistema social compuesto por personas que interactúan para alcanzar objetivos. Presenta estructura, coordinación y un propósito definido."
+    },
+
+    {
+      "type": "definition",
+      "term": "Sistema",
+      "content": "Conjunto de elementos interrelacionados cuyo funcionamiento depende de las relaciones entre sus partes."
+    },
+
+    {
+      "type": "text",
+      "content": "En administración, las organizaciones se entienden como sistemas abiertos que intercambian recursos, energía e información con su ambiente externo."
+    },
+
+    {
+      "type": "definition",
+      "term": "Sistema abierto",
+      "content": "Recibe recursos (inputs), los transforma mediante procesos internos y genera productos o servicios (outputs), recibiendo retroalimentación que permite corregir desvíos."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Inputs: recursos financieros, humanos, información, materiales.",
+        "Procesos: actividades, tecnología, métodos, coordinación.",
+        "Outputs: productos, servicios y resultados.",
+        "Feedback: información usada para ajustar y mejorar procesos."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Una empresa de software recibe capital humano (inputs), desarrolla aplicaciones (procesos), genera productos digitales (outputs) y analiza opiniones de usuarios para mejorar (feedback)."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Subsistemas organizacionales",
+      "content": [
+        "Subsistema técnico: tecnología, maquinaria, métodos.",
+        "Subsistema estructural: roles, jerarquía, división del trabajo.",
+        "Subsistema psicosocial: motivación, liderazgo, cultura, comportamiento.",
+        "Subsistema administrativo: planeación, organización, dirección y control."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Ambiente",
+      "content": "Conjunto de factores externos que influyen sobre la organización y que no pueden controlarse, pero sí analizarse y anticiparse."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Entorno económico: inflación, tipo de cambio, ciclos económicos.",
+        "Entorno social: cultura, valores, demografía.",
+        "Entorno político: políticas públicas, estabilidad.",
+        "Entorno legal: regulaciones laborales, impositivas, comerciales."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Error común en parciales: analizar problemas de la empresa como si fueran aislados. El enfoque sistémico exige observar interdependencias entre áreas, procesos y personas."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Características de una organización según el enfoque sistémico",
+      "content": [
+        "1. Tiene un propósito definido.",
+        "2. Está integrada por personas que cooperan.",
+        "3. Presenta estructura organizacional.",
+        "4. Coordina actividades para lograr eficiencia.",
+        "5. Interactúa continuamente con el entorno.",
+        "6. Posee subsistemas interdependientes.",
+        "7. Requiere retroalimentación para adaptarse."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "El enfoque sistémico es clave para comprender cómo los problemas organizacionales se influyen mutuamente y por qué los cambios en un área generan efectos en otras."
+    },
+
+    {
+      "type": "tip",
+      "content": "En parciales suele aparecer: describir un sistema abierto, explicar subsistemas organizacionales, o analizar un caso desde la visión sistémica. Practicá ejemplos concretos."
+    },
+
+    {
+      "type": "text",
+      "title": "Organización Tradicional vs Organización Inteligente",
+      "content": "Una organización tradicional se caracteriza por estructuras jerárquicas rígidas, centralización de decisiones, comunicación vertical y foco en la eficiencia. Una organización inteligente o que aprende es flexible, fomenta la descentralización, el aprendizaje continuo, la innovación y la gestión del conocimiento como ventaja competitiva."
+    },
+
+    {
+      "type": "definition",
+      "term": "Conocimiento tácito y explícito",
+      "content": "El conocimiento tácito es personal, difícil de formalizar y basado en la experiencia; se transmite mediante interacción social. El conocimiento explícito puede documentarse, almacenarse y comunicarse fácilmente mediante manuales, informes o bases de datos."
+    },
+
+    {
+      "type": "example",
+      "title": "Gestión del conocimiento",
+      "content": "La conversión del conocimiento tácito en explícito incrementa la capacidad de aprendizaje organizacional. Se utiliza mediante capacitaciones internas, mentoring, documentación sistemática y sistemas de información colaborativos."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Características de una organización inteligente",
+      "content": [
+        "Aprendizaje organizacional continuo.",
+        "Sistemas de información integrados.",
+        "Decisiones descentralizadas.",
+        "Procesos de retroalimentación sólidos.",
+        "Cultura de innovación y experimentación.",
+        "Trabajo colaborativo y horizontal.",
+        "Gestión activa del conocimiento.",
+        "Capacidad de adaptación rápida al cambio."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "title": "Advertencia típica de examen",
+      "content": "No confundir conocimiento tácito (experiencia, habilidades) con explícito (documentado). También se pregunta frecuentemente la diferencia entre organización tradicional e inteligente: una es rígida y jerárquica; la otra es flexible, innovadora y basada en el aprendizaje."
+    }
+
+  ]
+}
+
+,
+{
+  "id": "tema3",
+  "title": "Eficiencia, Eficacia y Productividad - Niveles y Roles Gerenciales",
+  "blocks": [
+    {
+      "type": "text",
+      "content": "Este tema define los conceptos fundamentales que utilizan los gerentes para evaluar el desempeño organizacional: eficiencia, eficacia y productividad. También introduce los niveles y roles de la gerencia dentro de la organización."
+    },
+
+    {
+      "type": "definition",
+      "term": "Eficiencia",
+      "content": "Capacidad de minimizar el uso de recursos para alcanzar un objetivo. Relación entre recursos utilizados y resultados obtenidos. Hacer las cosas correctamente."
+    },
+
+    {
+      "type": "definition",
+      "term": "Eficacia",
+      "content": "Grado en que se alcanzan los objetivos establecidos. Hacer las cosas correctas."
+    },
+
+    {
+      "type": "definition",
+      "term": "Productividad",
+      "content": "Relación entre la cantidad de bienes o servicios producidos (outputs) y la cantidad de recursos utilizados (inputs). Es una combinación de eficiencia + eficacia."
+    },
+
+    {
+      "type": "warning",
+      "content": "Error típico en parciales: confundir eficiencia con eficacia. Eficiencia = recursos. Eficacia = objetivos."
+    },
+
+    {
+      "type": "example",
+      "content": "Una fábrica puede ser muy eficiente usando pocos recursos, pero ineficaz si no logra cumplir con la producción requerida."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Relación entre eficiencia, eficacia y productividad",
+      "content": [
+        "Eficiente y eficaz → productividad máxima.",
+        "Eficiente pero ineficaz → ahorro de recursos, pero no se cumplen metas.",
+        "Ineficiente pero eficaz → se logran los objetivos, pero con alto costo.",
+        "Ineficiente e ineficaz → desempeño inaceptable."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Niveles de la gerencia"
+    },
+
+    {
+      "type": "text",
+      "content": "Las organizaciones estructuran la gerencia en tres niveles jerárquicos, cada uno con responsabilidades específicas."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Alta gerencia (top management): define misión, visión, estrategias, objetivos generales.",
+        "Gerencia media (middle management): traduce las estrategias en planes operativos y coordina departamentos.",
+        "Gerencia operativa o primera línea (first line managers): supervisan directamente a los empleados y controlan tareas diarias."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Roles gerenciales (Mintzberg)",
+      "content": "Conjunto de conductas esperadas que un gerente debe desempeñar en su puesto."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Roles gerenciales según Mintzberg",
+      "content": [
+        "Roles interpersonales: representante, líder, enlace.",
+        "Roles informativos: monitor, difusor, portavoz.",
+        "Roles decisorios: emprendedor, mediador de conflictos, asignador de recursos, negociador."
+      ]
+    },
+
+    {
+      "type": "tip",
+      "content": "En parciales suelen pedir: 'diferencie eficiencia de eficacia', 'explique productividad', o 'describa roles de Mintzberg con ejemplos'."
+    },
+
+    {
+      "type": "title",
+      "content": "Competencias gerenciales"
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Competencias técnicas: conocimiento del área y habilidades específicas.",
+        "Competencias humanas: liderazgo, motivación, comunicación.",
+        "Competencias conceptuales: visión global, análisis sistémico, pensamiento estratégico."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Un gerente operativo requiere mayor habilidad técnica. Un gerente medio necesita habilidades humanas. Un gerente de alta dirección necesita principalmente habilidades conceptuales."
+    },
+
+    {
+      "type": "title",
+      "content": "Ambiente organizacional"
+    },
+
+    {
+      "type": "text",
+      "content": "El desempeño gerencial está condicionado por variables del ambiente interno y externo. Para comprender el comportamiento de la organización se requiere una mirada sistémica."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Interno: cultura, clima, recursos, estructura.",
+        "Externo: economía, política, tecnología, sociedad, competencia, legislación."
+      ]
+    }
+  ]
+}
+,
+{
+  "id": "tema4",
+  "title": "Planeamiento, Objetivos y Proceso de Planificación",
+  "blocks": [
+    {
+      "type": "text",
+      "content": "El planeamiento es una de las funciones fundamentales del proceso administrativo. Permite anticipar escenarios, coordinar recursos y definir acciones para que la organización avance hacia sus objetivos."
+    },
+
+    {
+      "type": "definition",
+      "term": "Planeamiento",
+      "content": "Proceso continuo, sistemático y racional mediante el cual se establecen objetivos, se analizan alternativas y se definen acciones para alcanzarlos en un contexto incierto."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Funciones del planeamiento",
+      "content": [
+        "Establecer objetivos claros y medibles.",
+        "Reducir la incertidumbre futura.",
+        "Coordinar áreas y recursos.",
+        "Priorizar actividades.",
+        "Anticipar oportunidades y amenazas.",
+        "Optimizar la toma de decisiones."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Objetivos organizacionales"
+    },
+
+    {
+      "type": "definition",
+      "term": "Objetivo",
+      "content": "Resultado deseado que orienta las acciones de la organización. Debe ser claro, alcanzable, medible y coherente con la estrategia."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Objetivos estratégicos → Largo plazo. Definen la dirección global.",
+        "Objetivos tácticos → Mediano plazo. Transforman la estrategia en acciones para departamentos.",
+        "Objetivos operativos → Corto plazo. Actividades específicas, rutinarias y fácilmente medibles."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Ejemplo: Estratégico → expandirse en Latinoamérica. Táctico → aumentar ventas 20% en Chile. Operativo → realizar 30 visitas comerciales mensuales."
+    },
+
+    {
+      "type": "title",
+      "content": "Tipos de planes"
+    },
+
+    {
+      "type": "definition",
+      "term": "Plan",
+      "content": "Documento que define qué se hará, cómo, con qué recursos, quién es responsable y en qué plazos."
+    },
+
+    {
+      "type": "definition",
+      "term": "Programa",
+      "content": "Conjunto organizado y secuencial de actividades concretas necesarias para cumplir un plan."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Plan vs Programa (diferencias clave)",
+      "content": [
+        "El plan establece qué se quiere lograr y cómo.",
+        "El programa organiza actividades específicas para ejecutar el plan.",
+        "El plan es conceptual; el programa es operativo."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Error común en parciales: confundir plan con programa. El plan define; el programa ejecuta."
+    },
+
+    {
+      "type": "title",
+      "content": "Proceso de planeamiento"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Etapas del proceso de planeamiento",
+      "content": [
+        "1. Diagnóstico (análisis interno y externo → FODA).",
+        "2. Establecimiento de objetivos.",
+        "3. Formulación de estrategias.",
+        "4. Definición de políticas (criterios de acción).",
+        "5. Elaboración de planes y programas.",
+        "6. Presupuestación (recursos necesarios).",
+        "7. Control y evaluación (feedback)."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Si la empresa detecta amenaza de competencia barata, puede formular una estrategia de diferenciación y luego diseñar planes de marketing, programas de innovación y un presupuesto acorde."
+    },
+
+    {
+      "type": "title",
+      "content": "Relación entre planeamiento y ambiente"
+    },
+
+    {
+      "type": "text",
+      "content": "El planeamiento nunca es estático; se adapta a los cambios del ambiente interno y externo. Esto requiere retroalimentación constante para ajustar programas, recursos y prioridades."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Ambiente interno → cultura, estructura, recursos, capacidades.",
+        "Ambiente externo → economía, competencia, tecnología, política, sociedad."
+      ]
+    },
+
+    {
+      "type": "tip",
+      "content": "En los exámenes suelen pedir: definir planeamiento, distinguir objetivo/plan/programa, o describir el proceso paso a paso."
+    }
+  ]
+}
+,
+{
+  "id": "tema5",
+  "title": "Toma de Decisiones",
+  "blocks": [
+    {
+      "type": "text",
+      "content": "La toma de decisiones es un proceso fundamental en la gestión que implica elegir entre varias alternativas para resolver problemas o aprovechar oportunidades, y es esencial en todos los niveles organizacionales."
+    },
+    {
+      "type": "definition",
+      "term": "Toma de decisiones",
+      "content": "Proceso mediante el cual un gerente o individuo selecciona la mejor alternativa posible para alcanzar un objetivo o solucionar un problema."
+    },
+    {
+      "type": "title",
+      "content": "Tipos de Decisiones"
+    },
+    {
+      "type": "collapsible",
+      "title": "Clasificación según su naturaleza",
+      "content": [
+        "Decisiones programadas: rutinarias y repetitivas, basadas en reglas y procedimientos establecidos.",
+        "Decisiones no programadas: únicas, no estructuradas, requieren juicio, creatividad e intuición."
+      ]
+    },
+    {
+      "type": "example",
+      "content": "Un ejemplo de decisión programada es la reposición automática de inventarios; una decisión no programada es elegir una estrategia para ingresar a un nuevo mercado."
+    },
+    {
+      "type": "title",
+      "content": "Condiciones para la Toma de Decisiones"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Certeza: se conocen todos los resultados y sus probabilidades con exactitud.",
+        "Riesgo: se conocen probabilidades, pero no todos los resultados son seguros.",
+        "Incertidumbre: no se conocen las probabilidades ni los resultados posibles."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Tomar decisiones bajo incertidumbre requiere experiencia y puede beneficiarse del uso de herramientas cualitativas y cuantitativas para reducir riesgos."
+    },
+    {
+      "type": "title",
+      "content": "Proceso Racional de Toma de Decisiones"
+    },
+    {
+      "type": "list",
+      "content": [
+        "1. Identificación del problema o necesidad.",
+        "2. Generación de alternativas posibles.",
+        "3. Evaluación de cada alternativa según criterios definidos.",
+        "4. Selección de la alternativa óptima.",
+        "5. Implementación de la decisión tomada.",
+        "6. Evaluación de resultados y retroalimentación."
+      ]
+    },
+    {
+      "type": "text",
+      "content": "Este modelo supone un proceso racional y lógico, aunque en la práctica puede ser limitado por factores humanos y contextuales."
+    },
+    {
+      "type": "title",
+      "content": "Racionalidad Limitada (Herbert Simon)"
+    },
+    {
+      "type": "text",
+      "content": "Simon plantea que los decisores no pueden procesar toda la información debido a limitaciones cognitivas y de tiempo, por lo que buscan una solución 'suficientemente buena' en lugar de la óptima, proceso conocido como satisfacing."
+    },
+    {
+      "type": "tip",
+      "content": "Reconocer la racionalidad limitada ayuda a diseñar procesos de toma de decisiones más realistas y efectivos."
+    },
+    {
+      "type": "title",
+      "content": "Intuición en la Toma de Decisiones"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Basada en experiencia previa y patrones aprendidos.",
+        "Útil en situaciones de alta incertidumbre o cuando no hay suficiente tiempo para análisis profundo.",
+        "Complementa el análisis racional."
+      ]
+    },
+    {
+      "type": "example",
+      "content": "Un gerente que ha enfrentado crisis similares puede confiar en su intuición para decidir rápidamente."
+    },
+    {
+      "type": "title",
+      "content": "Herramientas Cuantitativas para la Toma de Decisiones"
+    },
+    {
+      "type": "collapsible",
+      "title": "Herramientas comunes",
+      "content": [
+        "Árboles de decisión: diagramas que visualizan alternativas y posibles resultados.",
+        "Análisis de costo-beneficio: comparación de costos y beneficios asociados a cada opción.",
+        "Matrices de decisión: tablas que ayudan a evaluar alternativas según criterios ponderados.",
+        "Simulaciones: modelos que predicen resultados bajo diferentes escenarios."
+      ]
+    },
+    {
+      "type": "title",
+      "content": "Sesgos y Errores Comunes en la Toma de Decisiones"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Exceso de confianza: sobreestimar la propia capacidad o precisión.",
+        "Anclaje: depender excesivamente en la primera información recibida.",
+        "Sesgo de confirmación: buscar solo información que confirme nuestras creencias.",
+        "Escalada del compromiso: persistir en decisiones fallidas por inversión previa.",
+        "Disponibilidad: basar el juicio en información fácilmente recordada."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Reconocer y mitigar estos sesgos mejora la calidad de las decisiones."
+    },
+    {
+      "type": "title",
+      "content": "Toma de Decisiones en Grupo"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Ventajas: más información, diversidad de perspectivas y mayor aceptación.",
+        "Desventajas: puede haber presión de grupo, polarización y toma más lenta.",
+        "Herramientas: lluvia de ideas, técnica del grupo nominal y método Delphi para decisiones estructuradas."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "Gestionar adecuadamente los grupos evita problemas como el pensamiento grupal (groupthink)."
+    },
+    {
+      "type": "title",
+      "content": "Creatividad y Resolución de Problemas"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Etapas: preparación → incubación → iluminación → verificación.",
+        "Pensamiento divergente para generar múltiples alternativas.",
+        "Técnicas útiles: brainstorming, análisis de causa raíz (Ishikawa), método de los 5 porqués."
+      ]
+    },
+    {
+      "type": "title",
+      "content": "Modelo de Herbert Simon – Racionalidad Limitada"
+    },
+
+    {
+      "type": "text",
+      "content": "Herbert Simon estableció que las decisiones no son perfectamente racionales. Las personas tienen límites de información, tiempo y capacidad cognitiva."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Etapas del modelo de Simón (Inteligencia – Diseño – Elección)",
+      "content": [
+        "1. Inteligencia → Identificación y análisis del problema.",
+        "2. Diseño → Búsqueda y elaboración de alternativas posibles.",
+        "3. Elección → Selección de la alternativa satisfactoria."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Racionalidad limitada",
+      "content": "Los decisores no buscan la mejor alternativa posible, sino una que sea suficientemente buena dadas sus limitaciones."
+    },
+
+    {
+      "type": "example",
+      "content": "Un gerente analiza solo tres alternativas de inversión en lugar de evaluar cientos de opciones disponibles."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Decisiones programadas vs. no programadas",
+      "content": [
+        "Programadas: repetitivas, rutinarias, se apoyan en reglas o procedimientos.",
+        "No programadas: nuevas, poco estructuradas, requieren creatividad y juicio."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Aprobar un descuento habitual → programada. Diseñar una estrategia para entrar a un nuevo mercado → no programada."
+    },
+
+    {
+      "type": "title",
+      "content": "Condiciones de decisión: certeza, riesgo e incertidumbre"
+    },
+
+    {
+      "type": "definition",
+      "term": "Certeza",
+      "content": "El decisor conoce con seguridad los resultados de cada alternativa."
+    },
+
+    {
+      "type": "definition",
+      "term": "Riesgo",
+      "content": "El decisor conoce las alternativas y puede asignar probabilidades a los posibles resultados."
+    },
+
+    {
+      "type": "definition",
+      "term": "Incertidumbre",
+      "content": "El decisor no conoce los resultados ni las probabilidades de ocurrencia."
+    },
+
+    {
+      "type": "warning",
+      "content": "Error típico: Riesgo ≠ Incertidumbre. Riesgo tiene probabilidades conocidas; incertidumbre no."
+    },
+
+    {
+      "type": "title",
+      "content": "Decisiones bajo certeza"
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Tabla bajo certeza (editable)",
+      "headers": ["Alternativa", "Resultado conocido", "Costo", "Beneficio esperado"],
+      "rows": [
+        ["A", "Determinístico", "1000", "1500"],
+        ["B", "Determinístico", "1200", "2000"],
+        ["C", "Determinístico", "900", "1100"]
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Decisiones bajo riesgo"
+    },
+
+    {
+      "type": "text",
+      "content": "Aquí se puede calcular el Valor Esperado (VE): suma ponderada de resultados según probabilidades."
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Matriz bajo riesgo – Probabilidades y resultados",
+      "headers": ["Alternativa", "Estado del mundo", "Probabilidad", "Resultado"],
+      "rows": [
+        ["A", "Alta demanda", "0.6", "2500"],
+        ["A", "Baja demanda", "0.4", "800"],
+        ["B", "Alta demanda", "0.5", "3000"],
+        ["B", "Baja demanda", "0.5", "500"],
+        ["C", "Alta demanda", "0.7", "1500"],
+        ["C", "Baja demanda", "0.3", "900"]
+      ]
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Valor Esperado (VE)",
+      "headers": ["Alternativa", "Fórmula", "Valor esperado"],
+      "rows": [
+        ["A", "(0.6 × 2500) + (0.4 × 800)", "1880"],
+        ["B", "(0.5 × 3000) + (0.5 × 500)", "1750"],
+        ["C", "(0.7 × 1500) + (0.3 × 900)", "1320"]
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Decisiones bajo incertidumbre"
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Matriz de incertidumbre (editable)",
+      "headers": ["Alternativa", "Escenario 1", "Escenario 2", "Escenario 3"],
+      "rows": [
+        ["A", "2000", "900", "1500"],
+        ["B", "3000", "500", "1200"],
+        ["C", "1800", "1100", "1400"]
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Criterio Maximin (pesimista)",
+      "content": [
+        "Elige la alternativa cuyo peor resultado es el mejor.",
+        "Minimiza pérdidas."
+      ]
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Tabla Maximin",
+      "headers": ["Alternativa", "Mínimo resultado", "Selección"],
+      "rows": [
+        ["A", "900", ""],
+        ["B", "500", ""],
+        ["C", "1100", "X"]
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Criterio Maximax (optimista)",
+      "content": [
+        "Selecciona la alternativa con el mejor resultado posible.",
+        "Maximiza ganancias."
+      ]
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Tabla Maximax",
+      "headers": ["Alternativa", "Máximo resultado", "Selección"],
+      "rows": [
+        ["A", "2000", ""],
+        ["B", "3000", "X"],
+        ["C", "1800", ""]
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Criterio Laplace (equiprobabilidad)",
+      "content": [
+        "Asume que todos los escenarios son igualmente probables.",
+        "Elige la alternativa con el promedio más alto."
+      ]
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Tabla Laplace",
+      "headers": ["Alternativa", "Fórmula", "Promedio", "Selección"],
+      "rows": [
+        ["A", "(2000 + 900 + 1500) / 3", "1467", ""],
+        ["B", "(3000 + 500 + 1200) / 3", "1567", "X"],
+        ["C", "(1800 + 1100 + 1400) / 3", "1433", ""]
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Criterio de Hurwicz (α optimismo)",
+      "content": [
+        "Combina máximo y mínimo según un coeficiente α.",
+        "Fórmula: α × (máx) + (1 − α) × (mín)."
+      ]
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Tabla Hurwicz (α = 0.6)",
+      "headers": ["Alternativa", "Fórmula", "Índice Hurwicz", "Selección"],
+      "rows": [
+        ["A", "(0.6 × 2000) + (0.4 × 900)", "1560", ""],
+        ["B", "(0.6 × 3000) + (0.4 × 500)", "2000", "X"],
+        ["C", "(0.6 × 1800) + (0.4 × 1100)", "1520", ""]
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Criterio de Minimax Regret (Savage)",
+      "content": [
+        "Minimiza el arrepentimiento potencial.",
+        "Compara cada alternativa con el mejor resultado posible en cada escenario."
+      ]
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Tabla de arrepentimiento (Regret)",
+      "headers": ["Alternativa", "Escenario 1", "Escenario 2", "Escenario 3", "Máximo arrepentimiento"],
+      "rows": [
+        ["A", "1000", "200", "0", "1000"],
+        ["B", "0", "600", "300", "600"],
+        ["C", "1200", "0", "100", "1200"]
+      ]
+    },
+
+    {
+      "type": "interactive-table",
+      "title": "Selección final según Minimax Regret",
+      "headers": ["Alternativa", "Máximo arrepentimiento", "Selección"],
+      "rows": [
+        ["A", "1000", ""],
+        ["B", "600", "X"],
+        ["C", "1200", ""]
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Proceso clásico de toma de decisiones",
+      "content": [
+        "1. Identificar el problema.",
+        "2. Generar alternativas.",
+        "3. Evaluar alternativas.",
+        "4. Elegir una alternativa.",
+        "5. Implementar.",
+        "6. Evaluar resultados (feedback)."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Laplace NO se usa cuando existen probabilidades conocidas. Con probabilidades se usan valor esperado o Bayes."
+    }
+  ]
+}
+,
+{
+  "id": "tema6",
+  "title": "Diseño Organizacional: Coordinación, Estandarización, Especialización y Descentralización",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "El diseño organizacional define cómo se divide el trabajo, cómo se coordinan las tareas y cómo fluye la autoridad. Su objetivo es lograr consistencia interna (coherencia entre elementos) y consistencia externa (adecuación al entorno)."
+    },
+
+    {
+      "type": "title",
+      "content": "Mecanismos de Coordinación (Mintzberg)"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Los cinco mecanismos fundamentales",
+      "content": [
+        "1) Ajuste mutuo → coordinación mediante comunicación informal.",
+        "2) Supervisión directa → un superior da órdenes y controla el trabajo.",
+        "3) Estandarización de procesos → se especifican los métodos de trabajo.",
+        "4) Estandarización de resultados → se definen los outputs esperados.",
+        "5) Estandarización de destrezas → la formación del trabajador garantiza la coordinación."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "En exámenes suelen preguntar: ¿cuál es el mecanismo coordinador dominante en cada configuración? → Mecánica: procesos. Profesional: destrezas. Adhocrática: ajuste mutuo."
+    },
+
+    {
+      "type": "definition",
+      "term": "Tecnoestructura",
+      "content": "Analistas que diseñan procesos, estándares y sistemas de control. Es quien impulsa la estandarización (procesos/resultados)."
+    },
+
+    {
+      "type": "definition",
+      "term": "Staff de apoyo",
+      "content": "Unidades que brindan servicios indirectos: legales, cafetería, limpieza, sistemas, seguridad, etc."
+    },
+
+    {
+      "type": "title",
+      "content": "Especialización del trabajo"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Especialización horizontal",
+      "content": [
+        "Divide el trabajo en tareas pequeñas y repetitivas.",
+        "Aumenta eficiencia, reduce costos, facilita control.",
+        "Pero reduce variedad, genera monotonía y baja motivación.",
+        "Lo contrario es la ampliación horizontal: sumar variedad de tareas."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Especialización vertical",
+      "content": [
+        "Separa el trabajo manual (operarios) del trabajo de decisión (supervisores).",
+        "Cuanto más verticalizada, más control jerárquico.",
+        "Lo contrario es la ampliación vertical: devolver control al trabajador."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Robbins relaciona la especialización excesiva con desmotivación y desempeño bajo (importante para preguntas de finales)."
+    },
+
+    {
+      "type": "title",
+      "content": "Formalización del comportamiento"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "¿Qué es formalizar?",
+      "content": [
+        "Definir reglas, procedimientos, descripciones de puesto y estándares.",
+        "Hace el comportamiento predecible y controlable.",
+        "Es más intensa en el núcleo operativo."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "La formalización convierte a la organización en más burocrática (en el sentido técnico, no coloquial)."
+    },
+
+    {
+      "type": "title",
+      "content": "Capacitación y Adoctrinamiento"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Diferencias clave",
+      "content": [
+        "Capacitación → enseña conocimientos y destrezas necesarias para el puesto.",
+        "Adoctrinamiento → instala valores, normas, cultura y creencias organizacionales."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "La burocracia profesional depende fuertemente de la capacitación extensa; la organización misionera depende del adoctrinamiento."
+    },
+
+    {
+      "type": "title",
+      "content": "Descentralización"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Tipos de descentralización",
+      "content": [
+        "Descentralización vertical → delegar decisiones a niveles inferiores.",
+        "Descentralización horizontal → otorgar poder a expertos y analistas.",
+        "Descentralización selectiva → algunas decisiones se delegan, otras no.",
+        "Descentralización global → poder ampliamente distribuido."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Examen clásico: diferenciar descentralización vertical (hacia abajo) de horizontal (hacia los especialistas)."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Cinco configuraciones de poder (Mintzberg)",
+      "content": [
+        "A → Centralización total (estrategia controla todo).",
+        "B → Descentralización horizontal limitada (tecnoestructura manda).",
+        "C → Descentralización vertical paralela (forma divisional).",
+        "D → Descentralización selectiva mixta (adhocracia).",
+        "E → Descentralización vertical y horizontal amplia (burocracia profesional)."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Configuraciones estructurales de Mintzberg"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Burocracia Profesional",
+      "content": [
+        "El núcleo operativo domina.",
+        "Altísima capacitación formal.",
+        "Descentralización horizontal y vertical amplia.",
+        "Estandarización de destrezas como mecanismo principal.",
+        "Ejemplos: hospitales, universidades, estudios legales."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "La Forma Divisional",
+      "content": [
+        "Surge en organizaciones grandes y diversificadas.",
+        "El poder se delega por productos/mercados → divisiones semiautónomas.",
+        "La oficina central controla mediante sistemas de desempeño (BCG, ROI).",
+        "Es altamente compatible con estrategias corporativas."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Examen frecuente: La forma divisional NO coordina por procesos; coordina por estandarización de resultados."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Adhocracia",
+      "content": [
+        "Configuración orgánica para entornos turbulentos e innovadores.",
+        "Mecanismo principal → ajuste mutuo.",
+        "Equipos multidisciplinarios por proyecto.",
+        "Estructura matricial: combina funciones con proyectos.",
+        "Alta descentralización selectiva.",
+        "Ejemplos: consultoras, desarrollos tecnológicos, agencias creativas."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Tipos de adhocracia",
+      "content": [
+        "Adhocracia Operativa → innova para clientes.",
+        "Adhocracia Administrativa → innova internamente; núcleo operativo puede ser automatizado o tercerizado."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Puntos clave para examen"
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Estandarización de destrezas = burocracia profesional.",
+        "Estandarización de procesos = burocracia mecánica.",
+        "Ajuste mutuo = adhocracia.",
+        "La forma divisional coordina por resultados.",
+        "La especialización excesiva reduce motivación (Robbins).",
+        "Diferenciar descentralización vertical vs. horizontal.",
+        "Tecnoestructura = analistas que estandarizan.",
+        "Staff = apoyo, no controla decisiones."
+      ]
+    }
+  ]
+}
+,
+{
+  "id": "tema7",
+  "title": "Estrategia: Ansoff, BCG, Porter y Hamel",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "La estrategia define la dirección de la organización y las acciones necesarias para alcanzar objetivos de largo plazo. Las herramientas más usadas en administración estratégica incluyen la Matriz de Ansoff, la Matriz BCG y las estrategias competitivas de Porter y Hamel."
+    },
+
+    {
+      "type": "title",
+      "content": "Matriz de Ansoff — Estrategias de Crecimiento"
+    },
+
+    {
+      "type": "text",
+      "content": "Ansoff propone cuatro alternativas estratégicas según si la organización mantiene o cambia productos y mercados."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Las 4 estrategias de Ansoff",
+      "content": [
+        "1) Penetración de mercado → mismo producto, mismo mercado.",
+        "2) Desarrollo de mercado → mismo producto, nuevo mercado.",
+        "3) Desarrollo de producto → nuevo producto, mismo mercado.",
+        "4) Diversificación → nuevo producto, nuevo mercado."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Penetración de mercado",
+      "content": "Incrementar ventas en el mercado actual con los productos actuales."
+    },
+
+    {
+      "type": "example",
+      "content": "Promociones para aumentar la venta de un producto existente en el mismo país."
+    },
+
+    {
+      "type": "definition",
+      "term": "Desarrollo de mercado",
+      "content": "Introducir productos actuales en nuevos mercados geográficos o nuevos segmentos."
+    },
+
+    {
+      "type": "example",
+      "content": "Ingresar con el mismo producto a otro país o a un nuevo segmento etario."
+    },
+
+    {
+      "type": "definition",
+      "term": "Desarrollo de producto",
+      "content": "Crear productos nuevos para el mercado actual."
+    },
+
+    {
+      "type": "example",
+      "content": "Una línea de autos existente incorpora un nuevo modelo dirigido al mismo público objetivo."
+    },
+
+    {
+      "type": "definition",
+      "term": "Diversificación",
+      "content": "Nuevos productos para nuevos mercados. Es la estrategia más riesgosa."
+    },
+
+    {
+      "type": "example",
+      "content": "Una empresa de electrodomésticos comienza a fabricar celulares para venderlos en otro país."
+    },
+
+    {
+      "type": "warning",
+      "content": "Error típico: confundir 'desarrollo de mercado' con diversificación. Diversificación implica CAMBIAR producto y mercado a la vez."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Riesgo asociado a cada estrategia",
+      "content": [
+        "✔ Penetración de mercado → riesgo bajo.",
+        "✔ Desarrollo de mercado → riesgo moderado.",
+        "✔ Desarrollo de producto → riesgo medio-alto.",
+        "✔ Diversificación → riesgo alto."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Matriz BCG — Portafolio de Negocios"
+    },
+
+    {
+      "type": "text",
+      "content": "La Matriz BCG clasifica unidades estratégicas de negocio según el crecimiento del mercado y su participación relativa."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Dimensiones de la Matriz BCG",
+      "content": [
+        "1) Crecimiento del mercado → atractivo del sector.",
+        "2) Participación relativa → competitividad de la unidad."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Estrella (Star)",
+      "content": "Participación alta + crecimiento alto. Generan ingresos, pero requieren inversión fuerte."
+    },
+
+    {
+      "type": "definition",
+      "term": "Vaca lechera (Cash Cow)",
+      "content": "Participación alta + crecimiento bajo. Generan flujo estable y financian otras unidades."
+    },
+
+    {
+      "type": "definition",
+      "term": "Interrogante (Question Mark)",
+      "content": "Participación baja + crecimiento alto. Necesitan inversión; pueden convertirse en estrella o en perro."
+    },
+
+    {
+      "type": "definition",
+      "term": "Perro (Dog)",
+      "content": "Participación baja + crecimiento bajo. Baja rentabilidad; suele recomendarse desinversión."
+    },
+
+    {
+      "type": "example",
+      "content": "Una marca líder en un mercado maduro con bajo crecimiento funciona como vaca lechera."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Estrategias típicas según posición BCG",
+      "content": [
+        "★ Estrella → invertir para mantener liderazgo.",
+        "💲 Vaca → cosechar y financiar otras unidades.",
+        "❓ Interrogante → invertir selectivamente o abandonar.",
+        "🐶 Perro → desinvertir o mantener al mínimo."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Error frecuente: creer que los perros siempre deben cerrarse. A veces se mantienen por razones estratégicas."
+    },
+
+    {
+      "type": "title",
+      "content": "Relación entre BCG y estructura organizacional"
+    },
+
+    {
+      "type": "text",
+      "content": "BCG se usa principalmente en organizaciones con estructura divisional, donde cada división es una unidad de negocio independiente."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "BCG y Forma Divisional (Mintzberg)",
+      "content": [
+        "La alta dirección coordina mediante estandarización de resultados.",
+        "Cada división recibe objetivos financieros específicos.",
+        "Los recursos se asignan según su posición en la matriz."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Estrategias Competitivas — Porter y Hamel"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Enfoques clásicos de Estrategia (Porter y Hamel)",
+      "content": [
+
+        {
+          "subtitle": "Michael Porter — Estrategias Genéricas",
+          "text": "Porter identifica tres estrategias competitivas que permiten a una empresa posicionarse en su industria:"
+        },
+        {
+          "type": "list",
+          "content": [
+            "Liderazgo en costos: ser el productor de menor costo.",
+            "Diferenciación: ofrecer un producto único y valorado.",
+            "Enfoque: concentrarse en un nicho y aplicar costos o diferenciación."
+          ]
+        },
+
+        {
+          "subtitle": "Gary Hamel — Estrategia Subversiva",
+          "text": "Hamel propone una estrategia basada en romper esquemas tradicionales y crear ventajas difíciles de imitar."
+        },
+        {
+          "type": "list",
+          "content": [
+            "Desafiar supuestos del sector.",
+            "Experimentación constante.",
+            "Romper reglas obsoletas del mercado.",
+            "Crear ventajas basadas en capacidades únicas e innovación."
+          ]
+        },
+
+        {
+          "type": "tip",
+          "content": "En parciales suele pedirse comparar Porter (posicionamiento competitivo) con Hamel (innovación radical)."
+        }
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Súper resumen para examen"
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Ansoff = matriz producto vs. mercado.",
+        "Diversificación = lo más riesgoso.",
+        "BCG = portafolio (crecimiento vs. participación).",
+        "Estrella → invertir. Vaca → cosechar. Interrogante → decidir. Perro → retirar.",
+        "BCG funciona mejor en estructura divisional.",
+        "Porter → costos, diferenciación, enfoque.",
+        "Hamel → romper reglas y cuestionar supuestos."
+      ]
+    }
+
+  ]
+}
+
+,
+{
+  "id": "tema8",
+  "title": "Cultura Organizacional",
+  "blocks": [
+    {
+      "type": "text",
+      "content": "La cultura organizacional es el conjunto de valores, creencias, normas y prácticas compartidas que influyen en la forma en que los miembros de una organización interactúan entre sí y con el entorno. Es un factor clave para el éxito y la cohesión interna."
+    },
+    {
+      "type": "definition",
+      "term": "Cultura organizacional",
+      "content": "Sistema de significados compartidos por los miembros de una organización, que guía comportamientos, decisiones y relaciones internas."
+    },
+    {
+      "type": "title",
+      "content": "Elementos de la Cultura Organizacional"
+    },
+    {
+      "type": "collapsible",
+      "title": "Principales elementos",
+      "content": [
+        "Valores: principios básicos y creencias que guían las acciones dentro de la organización.",
+        "Creencias: ideas y percepciones aceptadas como verdaderas por los miembros.",
+        "Normas: reglas no escritas sobre cómo comportarse y qué esperar.",
+        "Símbolos: logos, colores, imágenes y artefactos que representan la identidad organizacional.",
+        "Historias y mitos: relatos que transmiten valores y enseñanzas.",
+        "Rituales y ceremonias: eventos que refuerzan la cultura y el sentido de pertenencia."
+      ]
+    },
+    {
+      "type": "example",
+      "content": "Una empresa con cultura fuerte puede tener rituales como celebraciones mensuales para reconocer logros, que refuerzan el compromiso de los empleados."
+    },
+    {
+      "type": "warning",
+      "content": "No confundir cultura organizacional con clima organizacional. La cultura es más profunda y duradera, mientras que el clima es una percepción más temporal del ambiente de trabajo."
+    },
+    {
+      "type": "title",
+      "content": "Funciones de la Cultura Organizacional"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Define límites entre organizaciones y diferencia a una empresa de otra.",
+        "Proporciona identidad a los miembros, fomentando sentido de pertenencia.",
+        "Facilita el compromiso con las metas y valores organizacionales.",
+        "Guía la conducta y la toma de decisiones cotidianas.",
+        "Reduce la incertidumbre al establecer patrones claros de comportamiento."
+      ]
+    },
+    {
+      "type": "title",
+      "content": "Tipos de Cultura (según Handy y Harrison)"
+    },
+    {
+      "type": "collapsible",
+      "title": "Clasificación de culturas organizacionales",
+      "content": [
+        "Cultura de Poder: el poder se concentra en una persona o grupo centralizado que controla las decisiones.",
+        "Cultura de Rol: basada en normas, reglas y procedimientos estrictos, común en organizaciones burocráticas.",
+        "Cultura de Tarea: enfocada en proyectos y objetivos específicos, flexible y orientada a resultados.",
+        "Cultura de Persona: el individuo es el centro, valorando la autonomía y la satisfacción personal."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "Identificar el tipo de cultura ayuda a diseñar estrategias adecuadas de gestión y cambio organizacional."
+    },
+    {
+      "type": "title",
+      "content": "Fortaleza y Transmisión de la Cultura"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Cultura fuerte: valores profundamente arraigados y compartidos que generan cohesión y estabilidad.",
+        "Cultura débil: valores poco claros o contradictorios que pueden generar confusión y baja identidad.",
+        "Una cultura fuerte facilita el alineamiento estratégico, pero puede dificultar el cambio.",
+        "La cultura se transmite mediante historias, lenguaje, rituales, símbolos y socialización de nuevos empleados."
+      ]
+    },
+    {
+      "type": "example",
+      "content": "Las empresas tecnológicas suelen fomentar culturas fuertes con valores de innovación y colaboración, transmitidos desde la inducción."
+    },
+    {
+      "type": "title",
+      "content": "Socialización Organizacional"
+    },
+    {
+      "type": "collapsible",
+      "title": "Proceso de socialización",
+      "content": [
+        "Pre-ingreso: expectativas y actitudes antes de unirse a la organización.",
+        "Ingreso: adaptación inicial a la cultura y normas del nuevo entorno.",
+        "Metamorfosis: integración completa y aceptación de los valores y comportamientos."
+      ]
+    },
+    {
+      "type": "text",
+      "content": "La socialización es fundamental para que los nuevos empleados comprendan y se adapten a la cultura, favoreciendo la retención y el compromiso."
+    },
+    {
+      "type": "title",
+      "content": "Cambio Cultural"
+    },
+    {
+      "type": "text",
+      "content": "El cambio cultural es necesario cuando la cultura existente limita el desarrollo o la adaptación estratégica. Sin embargo, las culturas fuertes pueden resistirse al cambio, lo que requiere estrategias específicas de gestión."
+    },
+    {
+      "type": "collapsible",
+      "title": "Herramientas para el cambio cultural",
+      "content": [
+        "Liderazgo visible y comprometido con la nueva visión.",
+        "Recompensas y reconocimiento para conductas alineadas con la nueva cultura.",
+        "Rediseño de la estructura organizacional y procesos.",
+        "Selección y capacitación orientadas a los nuevos valores."
+      ]
+    },
+    {
+      "type": "warning",
+      "content": "Intentar cambiar la cultura sin considerar las resistencias internas puede generar conflictos y fracasos en la implementación."
+    }
+  ]
+}
+
+
+,
+{
+  "id": "tema9",
+  "title": "Diseño y Estructura Organizacional",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "La estructura organizacional define cómo se dividen, agrupan y coordinan las actividades dentro de una organización. Su diseño influye directamente en la eficiencia, la comunicación y la capacidad de adaptación al entorno."
+    },
+
+    {
+      "type": "definition",
+      "term": "Estructura organizacional",
+      "content": "Sistema formal de tareas, relaciones laborales y mecanismos de coordinación que permiten alcanzar los objetivos organizacionales."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Elementos del diseño organizacional",
+      "content": [
+        "✔ **Especialización del trabajo**: grado en que se dividen las tareas.",
+        "✔ **Departamentalización**: forma en que se agrupan actividades.",
+        "✔ **Cadena de mando**: quién tiene autoridad sobre quién.",
+        "✔ **Tramo de control**: cuántos empleados reportan a un gerente.",
+        "✔ **Centralización vs descentralización**: dónde se toman las decisiones.",
+        "✔ **Formalización**: grado en que las reglas están estandarizadas y escritas."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Departamentalización"
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Funcional → agrupación por funciones (marketing, finanzas, RRHH).",
+        "Por productos → cada producto o línea se convierte en una división.",
+        "Geográfica → organización por regiones o zonas.",
+        "Por clientes → según tipo de cliente (empresas, minoristas, gobierno).",
+        "Por procesos → según etapas de producción o servicio."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Un banco puede tener departamentos para clientes minoristas, empresas y banca premium (departamentalización por cliente)."
+    },
+
+    {
+      "type": "title",
+      "content": "Tipos clásicos de estructuras"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Modelos estructurales",
+      "content": [
+        "**Estructura simple**: baja formalización, un solo líder central.",
+        "**Estructura funcional**: agrupación por funciones; eficiente pero puede generar aislamiento entre áreas.",
+        "**Estructura divisional**: se organiza por productos, regiones o clientes; flexible pero puede duplicar recursos.",
+        "**Estructura matricial**: combina funcional + divisional; cada empleado puede tener dos jefes → puede generar conflictos.",
+        "**Estructura por equipos**: organización horizontal, menos jerarquía, mayor autonomía.",
+        "**Estructura en red**: la empresa externaliza actividades y se enfoca en su núcleo central."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Error común: confundir estructura funcional con divisional. La funcional agrupa por funciones internas; la divisional agrupa por productos, regiones o clientes."
+    },
+
+    {
+      "type": "title",
+      "content": "Mecanismos de coordinación (Mintzberg)"
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Supervisión directa.",
+        "Estandarización de procesos.",
+        "Estandarización de resultados.",
+        "Estandarización de habilidades.",
+        "Ajuste mutuo (comunicación informal)."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Ajuste mutuo",
+      "content": "Coordinación mediante comunicación informal entre personas, frecuente en estructuras orgánicas."
+    },
+
+    {
+      "type": "title",
+      "content": "Factores que influyen en el diseño organizacional"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Principales factores",
+      "content": [
+        "**Estrategia**: diferenciación → estructura flexible; liderazgo en costos → estructura mecanicista.",
+        "**Tecnología**: tareas rutinarias → estructuras formales; no rutinarias → estructuras orgánicas.",
+        "**Tamaño**: organizaciones grandes → mayor burocracia y formalización.",
+        "**Entorno**: entornos dinámicos → estructuras orgánicas; entornos estables → mecanicistas."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Modelos mecanicista vs orgánico"
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "**Mecanicista**: alta formalización, muchas reglas, jerarquía fuerte, decisiones centralizadas.",
+        "**Orgánica**: flexible, horizontal, comunicación fluida, trabajos menos definidos, decisiones descentralizadas."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Una startup tecnológica suele tener una estructura orgánica, mientras que una fábrica automotriz tiene una estructura mecanicista."
+    },
+
+    {
+      "type": "title",
+      "content": "Ventajas y desventajas de los tipos de estructuras"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Comparación rápida",
+      "content": [
+        "**Funcional**: + eficiencia, + especialización / - mala comunicación entre áreas.",
+        "**Divisional**: + flexibilidad, + orientación al mercado / - duplicación de recursos.",
+        "**Matricial**: + uso eficiente de recursos / - conflictos por doble autoridad.",
+        "**Equipos**: + autonomía / - requiere capacitación constante.",
+        "**En red**: + flexibilidad / - dependencia de terceros."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Tendencias modernas"
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Organizaciones ágiles.",
+        "Jerarquías planas.",
+        "Trabajo remoto y digital.",
+        "Estructuras híbridas.",
+        "Empresas basadas en datos."
+      ]
+    },
+
+    {
+      "type": "tip",
+      "content": "En los parciales suelen pedir comparar estructuras mecanicistas vs orgánicas, o pedir ventajas/desventajas de la estructura funcional o matricial."
+    }
+
+  ]
+}
+,
+{
+  "id": "tema10",
+  "title": "Cambio Organizacional",
+  "blocks": [
+
+    {
+      "type": "definition",
+      "term": "Cambio organizacional",
+      "content": "Proceso mediante el cual una organización se mueve desde su situación actual hacia un estado futuro deseado para mejorar su eficiencia y eficacia."
+    },
+
+    {
+      "type": "text",
+      "content": "Dentro de toda organización existen fuerzas que impulsan el cambio y fuerzas que lo frenan. Administrar el cambio implica manejar ese equilibrio."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Modelo del campo de fuerzas de Kurt Lewin",
+      "content": [
+        "Toda organización está atravesada por dos fuerzas:",
+        "- **Fuerzas impulsoras**: presionan hacia el cambio (tecnología, competencia, crisis, nuevas demandas).",
+        "- **Fuerzas restrictivas**: generan resistencia (hábitos, cultura, estructuras, miedo, desconocimiento).",
+        "El cambio ocurre cuando las fuerzas impulsoras superan a las restrictivas."
+      ]
+    },
+
+    {
+      "type": "list",
+      "title": "Tipos de cambio",
+      "content": [
+        "**Cambio evolutivo**: gradual, continuo, orientado a mejoras incrementales.",
+        "**Cambio revolucionario**: rápido, profundo, implica reingeniería, reestructuración o innovación radical."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Proceso de administración del cambio",
+      "content": [
+        "**1. Determinar la necesidad del cambio**: detectar problemas y sus causas.",
+        "**2. Decidir el cambio**: definir el estado futuro deseado y los obstáculos.",
+        "**3. Implementar el cambio**: puede ser descendente (desde gerencia) o ascendente (desde equipos).",
+        "**4. Evaluar el cambio**: comparar resultados antes y después, y ajustar."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "Los gerentes deben desarrollar habilidades para dirigir el cambio, ya que la resistencia es habitual y las organizaciones requieren adaptarse constantemente al entorno."
+    }
+
+  ]
+}
+,
+{
+  "id": "tema11",
+  "title": "Innovación",
+  "blocks": [
+
+    {
+      "type": "definition",
+      "term": "Innovación",
+      "content": "Proceso mediante el cual una idea creativa se transforma en un producto, servicio, proceso o método que genera valor para la organización."
+    },
+
+    {
+      "type": "text",
+      "content": "La innovación implica creatividad, implementación y generación de valor. Es fundamental en entornos competitivos y cambiantes."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Creatividad, Invención e Innovación: diferencias",
+      "content": [
+        "**Creatividad**: generar ideas originales y útiles.",
+        "**Invención**: creación de algo nuevo (idea materializada, prototipo).",
+        "**Innovación**: implementación exitosa de un invento, convirtiéndolo en valor económico o funcional."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Enfoques de creatividad en las organizaciones",
+      "content": [
+        "**Antiguo enfoque**: solo unos pocos individuos son creativos; la creatividad se usa solo en áreas estratégicas; problemas cotidianos se resuelven de forma rutinaria.",
+        "**Nuevo enfoque**: creatividad colaborativa; mayor participación de empleados; creatividad como solución integral para procesos, clientes y problemas internos."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "Innovar no es un evento puntual, sino un proceso continuo dentro de la organización."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Proceso de innovación",
+      "content": [
+        "**1. Desarrollo de conocimiento**: investigación, capacitación, análisis de datos.",
+        "**2. Transformación del conocimiento**: creación de prototipos, pruebas, experimentación.",
+        "**3. Respuesta del mercado**: evaluación del valor generado, validación con usuarios y clientes."
+      ]
+    },
+
+    {
+      "type": "list",
+      "title": "¿Por qué innovar?",
+      "content": [
+        "Permite a las organizaciones adaptarse a cambios tecnológicos.",
+        "Genera ventaja competitiva.",
+        "Incrementa la eficiencia interna.",
+        "Mejora la calidad de productos y servicios.",
+        "Responde a necesidades cambiantes de clientes y mercados."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Fuentes de innovación según Peter Drucker",
+      "content": [
+        "Dentro de la empresa:",
+        "- Lo inesperado.",
+        "- Lo incongruente.",
+        "- Necesidades del proceso.",
+        "- Cambios en la estructura del mercado o industria.",
+        "Fuera de la empresa:",
+        "- Cambios demográficos.",
+        "- Cambios en percepciones y significados.",
+        "- Nuevo conocimiento científico o tecnológico."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Tipos de innovación",
+      "content": [
+        "**Por impacto:**",
+        "- Incremental (mejoras pequeñas y constantes).",
+        "- Radical (cambios disruptivos).",
+        "**Por resultado:**",
+        "- De producto.",
+        "- De proceso.",
+        "- De marketing.",
+        "- Organizacional.",
+        "**Por grado de novedad:**",
+        "- Nueva para la empresa.",
+        "- Nueva para el mercado."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Gestión de la innovación",
+      "content": [
+        "La innovación puede gestionarse de distintas formas:",
+        "- **Continua**: parte constante de la estrategia.",
+        "- **Puntual**: aparece ante necesidades específicas.",
+        "- **Oculta**: surge en la rutina sin que haya un sistema formal.",
+        "Elementos necesarios para innovar:",
+        "- Estrategia sólida.",
+        "- Cultura abierta al cambio.",
+        "- Procesos organizados.",
+        "- Tecnología adecuada.",
+        "- Estructura flexible.",
+        "- Personas capacitadas."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Estrategia del Océano Azul",
+      "content": "Enfoque estratégico que propone crear nuevos mercados (océanos azules) en lugar de competir en mercados existentes saturados (océanos rojos)."
+    }
+
+  ]
+}
+,
+{
+  "id": "tema12",
+  "title": "Conflictos, Negociación y Poder",
+  "blocks": [
+
+    {
+      "type": "definition",
+      "term": "Conflicto organizacional",
+      "content": "Disputa que surge cuando metas, intereses o valores entre individuos o grupos son incompatibles y frustran los esfuerzos de otros para alcanzar sus objetivos."
+    },
+
+    {
+      "type": "text",
+      "content": "El conflicto no debe eliminarse por completo: bien administrado puede ser funcional y mejorar creatividad, adaptación y cambio."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Fuentes del conflicto",
+      "content": [
+        "**Entre personas**: diferencias de metas, valores o percepciones.",
+        "**Dentro de los grupos**: roles indefinidos, expectativas contradictorias.",
+        "**Entre grupos o departamentos**: competencia por recursos o estatus.",
+        "**Entre organizaciones**: conflicto interempresarial o ético."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Origen de los conflictos",
+      "content": [
+        "Diferencias de metas y plazos.",
+        "Superposición de autoridad.",
+        "Interdependencia de tareas.",
+        "Sistemas distintos de evaluación o remuneración.",
+        "Recursos escasos.",
+        "Incongruencias de estatus."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Estrategias para manejar conflictos",
+      "content": [
+        "**Compromiso**: ambas partes ceden un poco.",
+        "**Colaboración**: se busca una solución que satisfaga a ambos lados.",
+        "**Acomodación**: una parte cede completamente.",
+        "**Evasión**: se evita el conflicto sin resolverlo.",
+        "**Competencia**: cada parte trata de maximizar su propio beneficio."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Estrategias centradas en individuos",
+      "content": [
+        "Conciencia de los orígenes del conflicto.",
+        "Desarrollo de habilidades para la diversidad.",
+        "Rotación de puestos para comprender otras áreas.",
+        "Transferencias permanentes o despidos cuando es necesario."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Estrategias centradas en la organización",
+      "content": [
+        "Modificar estructura o cultura organizacional.",
+        "Cambiar directamente la causa del conflicto (autoridad, remuneraciones, procesos)."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Negociación"
+    },
+
+    {
+      "type": "definition",
+      "term": "Negociación",
+      "content": "Proceso mediante el cual dos o más partes buscan un acuerdo para resolver un conflicto cuando poseen un poder similar."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Tipos de negociación",
+      "content": [
+        "**Distributiva**: cada parte busca obtener la mayor parte posible del beneficio (ganar–perder).",
+        "**Integradora**: se buscan soluciones cooperativas que beneficien a ambas partes (ganar–ganar)."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Actores externos en la negociación",
+      "content": [
+        "**Negociador tercero**: experto imparcial que facilita el proceso.",
+        "**Mediador**: facilita comunicación; no impone soluciones.",
+        "**Árbitro**: impone un acuerdo obligatorio para las partes."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Estrategias para fomentar negociaciones integradoras",
+      "content": [
+        "Destacar metas superiores compartidas.",
+        "Enfocarse en el problema, no en las personas.",
+        "Centrarse en intereses, no en posiciones.",
+        "Generar opciones creativas de beneficio mutuo.",
+        "Asegurar justicia en el reparto de resultados."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Poder y Política en las Organizaciones"
+    },
+
+    {
+      "type": "definition",
+      "term": "Poder",
+      "content": "Capacidad de influir en la conducta de otros para lograr determinadas metas."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Tipos de poder",
+      "content": [
+        "**Legítimo**: basado en la posición formal.",
+        "**De recompensa**: capacidad de otorgar beneficios.",
+        "**Coercitivo**: capacidad de castigar.",
+        "**Experto**: basado en conocimientos o habilidades.",
+        "**Referente**: basado en carisma, admiración o respeto."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "La política organizacional puede usarse de manera positiva para impulsar cambios o proteger intereses legítimos."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Estrategias políticas para ganar y conservar poder",
+      "content": [
+        "Controlar la incertidumbre.",
+        "Hacerse irremplazable.",
+        "Ocupar posiciones centrales en el flujo de trabajo.",
+        "Generar recursos (insumos, tecnología, conocimiento).",
+        "Establecer alianzas internas y externas."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Cómo ejercer poder de forma efectiva",
+      "content": [
+        "Basarse en información objetiva.",
+        "Contratar expertos externos para dar credibilidad.",
+        "Controlar el orden del día (agenda).",
+        "Buscar soluciones donde todos ganen."
+      ]
+    }
+
+  ]
+}
+,
+{
+  "id": "tema13",
+  "title": "Control Organizacional",
+  "blocks": [
+
+    {
+      "type": "definition",
+      "term": "Control organizacional",
+      "content": "Proceso mediante el cual los gerentes monitorean y regulan la eficiencia y eficacia con que la organización y sus miembros realizan las actividades necesarias para alcanzar las metas."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Importancia del control",
+      "content": [
+        "Determinar la eficacia en el uso de recursos.",
+        "Aumentar la calidad de bienes y servicios.",
+        "Evaluar el desempeño de los empleados.",
+        "Elevar el nivel de innovación organizacional."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Tipos de control"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Sistemas de control",
+      "content": [
+        "**Control preventivo**: detecta problemas antes de que ocurran.",
+        "**Control concurrente**: retroalimentación inmediata durante el proceso.",
+        "**Control por retroalimentación**: evalúa resultados finales para corregir a futuro."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Proceso de control"
+    },
+
+    {
+      "type": "ordered-list",
+      "content": [
+        "Fijar normas de desempeño (metas, eficiencia, calidad, innovación).",
+        "Medir el desempeño actual (resultados o conductas).",
+        "Comparar el desempeño real con las normas.",
+        "Tomar medidas correctivas cuando existan desviaciones."
+      ]
+    },
+
+    {
+      "type": "title",
+      "content": "Tres sistemas de control organizacional"
+    },
+
+    {
+      "type": "collapsible",
+      "title": "1. Control de resultados",
+      "content": [
+        "**Medidas financieras**: razones de liquidez, apalancamiento, actividad y utilidades.",
+        "**Metas organizacionales**: estándares específicos para divisiones y áreas.",
+        "**Presupuestos operativos**: asignan recursos y definen límites de actuación."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "2. Control de la conducta",
+      "content": [
+        "**Supervisión directa**: contacto personal con subordinados.",
+        "**Administración por objetivos (APO)**:",
+        "   1) Fijar metas en cada nivel.",
+        "   2) Acordarlas entre gerente y empleado.",
+        "   3) Revisar periódicamente el avance.",
+        "**Control burocrático**: reglas, procedimientos y estándares operativos."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "3. Control de clanes",
+      "content": [
+        "Basado en valores, cultura y normas interiorizadas.",
+        "Fomenta autodisciplina y alineación con la misión.",
+        "Funciona mejor en organizaciones con cultura fuerte."
+      ]
+    }
+
+  ]
+}
+,
+{
+  "id": "tema14",
+  "title": "Planificación Estratégica",
+  "blocks": [
+    {
+      "type": "text",
+      "content": "La planificación estratégica define la dirección a largo plazo de la organización. Permite alinear recursos, anticipar cambios del entorno y establecer prioridades."
+    },
+
+    {
+      "type": "definition",
+      "term": "Estrategia",
+      "content": "Patrón coherente de decisiones que determinan el alcance, posicionamiento y ventajas competitivas de una organización."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Componentes de la planificación estratégica",
+      "content": [
+        "• **Misión** → Propósito fundamental de la organización.",
+        "• **Visión** → Imagen futura deseada.",
+        "• **Valores** → Principios que guían el comportamiento.",
+        "• **Objetivos estratégicos** → Metas de largo plazo.",
+        "• **Estrategias** → Caminos para alcanzar los objetivos."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Misión",
+      "content": "Razón de ser de la organización. Responde a qué hace, para quién y cómo lo hace."
+    },
+
+    {
+      "type": "definition",
+      "term": "Visión",
+      "content": "Proyección del futuro al que aspira llegar la organización."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Análisis estratégico (interno + externo)",
+      "content": [
+        "• **Análisis externo**: identifica oportunidades y amenazas.",
+        "   - Entorno económico, tecnológico, político, social.",
+        "   - Competencia, proveedores, clientes.",
+        "• **Análisis interno**: identifica fortalezas y debilidades.",
+        "   - Recursos, capacidades, procesos, cultura, tecnología.",
+        "• **FODA** → integra ambos análisis."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Ejemplo FODA: Oportunidad → mercado en crecimiento. Amenaza → nueva regulación. Fortaleza → marca reconocida. Debilidad → costos altos."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Niveles de estrategia",
+      "content": [
+        "• **Estrategia corporativa** (nivel corporación): define en qué negocios participa la empresa.",
+        "• **Estrategia de negocio** (nivel unidad): cómo competir en un mercado específico.",
+        "• **Estrategia funcional** (marketing, RRHH, operaciones): apoyo operativo a la estrategia."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "La planificación estratégica orienta el resto del proceso administrativo: planeamiento, decisiones, coordinación, control e innovación."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Proceso de planificación estratégica",
+      "content": [
+        "1. Diagnóstico estratégico (interno + externo).",
+        "2. Definición de misión, visión y valores.",
+        "3. Establecimiento de objetivos estratégicos.",
+        "4. Formulación de estrategias.",
+        "5. Implementación (planes, recursos, estructura).",
+        "6. Control estratégico y retroalimentación."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Error típico: confundir objetivos estratégicos (largo plazo) con tácticos u operativos. Los estratégicos son amplios, generales y de largo horizonte."
+    },
+
+    {
+      "type": "text",
+      "content": "La planificación estratégica es esencial para relacionar la organización con su entorno, anticipar cambios y asegurar congruencia entre estructura, cultura y recursos."
+    }
+  ]
+}
+]

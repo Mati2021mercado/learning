@@ -1,0 +1,42 @@
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Administración 2 — Apunte Interactivo</title>
+  <!-- En producción enlazar a styles.css -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <header class="logo">Admin 2 — Apuntes</header>
+      <input id="search" type="search" placeholder="Buscar tema, término o ejemplo..." />
+      <nav id="topics"></nav>
+      <div id="controls">
+        <button id="expandAll">Expandir todo</button>
+        <button id="collapseAll">Colapsar todo</button>
+      </div>
+      <footer class="credits">Hecho para estudio • Contenido editable</footer>
+    </aside>
+
+    <main id="main">
+      <div id="toolbar">
+        <h1 id="pageTitle">Administración 2 — Apunte Interactivo</h1>
+        <div id="meta">Contenido cargado desde <code>contenido.json</code></div>
+      </div>
+
+      <article id="content">
+        <p class="hint">Cargando contenido...</p>
+      </article>
+    </main>
+  </div>
+
+  <!-- En producción enlazar a scripts.js -->
+  <script src="app.js" defer></script>
+  <script src="tablas.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,1278 @@
+
+[
+  {
+  "id": "tema1",
+  "title": "Organización y Enfoque Sistémico",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "Una organización es un sistema social compuesto por personas que interactúan entre sí para alcanzar objetivos. Su existencia implica estructura, coordinación y un propósito definido."
+    },
+
+    {
+      "type": "definition",
+      "term": "Sistema",
+      "content": "Conjunto de elementos interrelacionados que funcionan como un todo y cuyo comportamiento depende de las relaciones entre sus partes."
+    },
+
+    {
+      "type": "text",
+      "content": "La teoría de sistemas aplicada a las organizaciones las considera como sistemas abiertos, en constante intercambio con su ambiente externo."
+    },
+
+    {
+      "type": "definition",
+      "term": "Sistema abierto",
+      "content": "Aquel que recibe recursos del entorno (inputs), los transforma mediante procesos internos y entrega productos o servicios hacia el ambiente (outputs). Además recibe retroalimentación para corregir desvíos."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Inputs: recursos financieros, humanos, materiales, información.",
+        "Procesos: actividades, procedimientos, tecnología, coordinación.",
+        "Outputs: productos → bienes; servicios; resultados logrados.",
+        "Feedback: información que permite ajustar procesos."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Una fábrica recibe materias primas (inputs), las transforma mediante procesos industriales, y entrega productos terminados (outputs). La retroalimentación surge de reclamos, ventas, fallas detectadas, etc."
+    },
+
+    {
+      "type": "text",
+      "content": "Toda organización interactúa con múltiples dimensiones del entorno. Estas dimensiones influyen sobre la estrategia, estructura y decisiones."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Entorno económico: inflación, tipo de cambio, ciclos económicos.",
+        "Entorno social: cultura, valores, tendencias demográficas.",
+        "Entorno político: políticas públicas, estabilidad, regulaciones.",
+        "Entorno legal: normativas laborales, impositivas, comerciales."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Ambiente",
+      "content": "Conjunto de factores externos que afectan a la organización. No pueden controlarse directamente, pero sí analizarse y anticiparse."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Características principales de una organización (según visión sistémica)",
+      "content": [
+        "1. Tiene un propósito u objetivo claro.",
+        "2. Está formada por personas que cooperan.",
+        "3. Posee una estructura definida: división del trabajo, roles, jerarquía.",
+        "4. Coordina actividades para evitar duplicaciones, errores o ineficiencias.",
+        "5. Interactúa con su entorno, recibiendo influencia constante.",
+        "6. Presenta subsistemas internos que deben funcionar de manera integrada.",
+        "7. Requiere retroalimentación para adaptarse y corregir desviaciones."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Subsistemas organizacionales típicos",
+      "content": [
+        "Subsistema técnico: tecnología, métodos, maquinaria.",
+        "Subsistema estructural: departamentos, jerarquía, formalización.",
+        "Subsistema psicosocial: motivación, liderazgo, comportamiento humano.",
+        "Subsistema administrativo: planificación, control, toma de decisiones."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Error habitual: pensar que una organización funciona como una suma de partes separadas. En enfoque sistémico, el todo es más que la suma de las partes: las relaciones importan más que los elementos individuales."
+    },
+
+    {
+      "type": "text",
+      "content": "La visión sistémica es fundamental en Administración 2, porque permite entender que los problemas no deben analizarse de manera aislada, sino considerando las interdependencias entre departamentos, procesos y personas."
+    }
+
+  ]
+},
+  {
+  "id": "tema2",
+  "title": "Eficiencia, Eficacia y Productividad",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "Los conceptos de eficacia, eficiencia y productividad son esenciales para evaluar el desempeño organizacional. Aunque suelen confundirse, cada uno mide un aspecto diferente del logro organizacional."
+    },
+
+    {
+      "type": "definition",
+      "term": "Eficacia",
+      "content": "Grado en que se alcanzan los objetivos planteados. Se centra en el resultado final, sin considerar la cantidad de recursos utilizados."
+    },
+
+    {
+      "type": "example",
+      "content": "Un equipo de ventas que debía vender 100 unidades y vendió 120 fue eficaz, independientemente de si usó muchos o pocos recursos para lograrlo."
+    },
+
+    {
+      "type": "definition",
+      "term": "Eficiencia",
+      "content": "Relación entre los resultados obtenidos y los recursos utilizados. Una organización es eficiente si logra sus objetivos con el menor gasto posible de tiempo, dinero o esfuerzo."
+    },
+
+    {
+      "type": "example",
+      "content": "Si dos equipos producen 100 unidades pero uno gasta la mitad del presupuesto, ese equipo es más eficiente."
+    },
+
+    {
+      "type": "warning",
+      "content": "Error típico en exámenes: creer que eficiencia y eficacia son lo mismo. Eficacia = lograr objetivos. Eficiencia = lograr objetivos usando bien los recursos."
+    },
+
+    {
+      "type": "text",
+      "content": "La combinación ideal es ser eficaz (cumplir objetivos) y eficiente (hacerlo sin desperdiciar recursos)."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Relación entre eficacia, eficiencia y productividad",
+      "content": [
+        "La eficacia se enfoca en el QUÉ: si se cumplió el objetivo.",
+        "La eficiencia se enfoca en el CÓMO: optimización del uso de recursos.",
+        "La productividad combina ambos conceptos y permite evaluar el desempeño global."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Productividad",
+      "content": "Relación entre los resultados obtenidos (outputs) y los recursos utilizados (inputs). Permite medir cuán bien convierte una organización sus recursos en productos o servicios."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Productividad = Resultados / Recursos",
+        "Aumenta si se produce más con los mismos recursos.",
+        "Aumenta si se mantiene la producción reduciendo recursos.",
+        "Puede bajar aunque haya eficacia, si los recursos se usan mal."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Una fábrica que produce 100 piezas con 10 trabajadores tiene una productividad de 10 piezas por empleado. Si produce 120 con la misma cantidad de empleados, su productividad aumentó."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Eficacia vs. Eficiencia vs. Productividad — Cuadro comparativo",
+      "content": [
+        "✔ Eficacia: ¿Se logró el objetivo? (Sí/No)",
+        "✔ Eficiencia: ¿Cómo se utilizaron los recursos? (Mejor/Peor)",
+        "✔ Productividad: ¿Cuál fue la relación entre outputs e inputs?",
+        "Ejemplo: Una empresa puede ser eficaz sin ser eficiente, o eficiente sin ser eficaz."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "En la administración moderna, la productividad se relaciona con el desempeño global de la organización y se usa como indicador clave en planificación, control y evaluación."
+    },
+
+    {
+      "type": "warning",
+      "content": "No confundir productividad con producción. Producción es cantidad total fabricada; productividad es relación entre lo producido y los recursos usados."
+    }
+
+  ]
+}
+,
+  {
+  "id": "tema3",
+  "title": "Planeamiento y Objetivos",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "El planeamiento es el proceso mediante el cual la organización anticipa, coordina y define las acciones necesarias para alcanzar sus objetivos. Permite reducir la incertidumbre, ordenar recursos y establecer prioridades."
+    },
+
+    {
+      "type": "definition",
+      "term": "Planeamiento",
+      "content": "Proceso continuo y sistemático que establece metas, define acciones y coordina recursos para alcanzar los resultados deseados."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Funciones del planeamiento",
+      "content": [
+        "Establecer objetivos claros.",
+        "Determinar cursos de acción.",
+        "Asignar recursos.",
+        "Reducir la incertidumbre.",
+        "Anticipar problemas futuros.",
+        "Coordinar actividades organizacionales."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "Los objetivos organizacionales guían el comportamiento y las decisiones. Se clasifican según su horizonte temporal y nivel estratégico."
+    },
+
+    {
+      "type": "definition",
+      "term": "Objetivo",
+      "content": "Resultado deseado que orienta las acciones y decisiones de la organización."
+    },
+
+    {
+      "type": "list",
+      "content": [
+        "Objetivos estratégicos → Largo plazo. Determinan la dirección general de la organización.",
+        "Objetivos tácticos → Mediano plazo. Traducen la estrategia en planes para áreas o departamentos.",
+        "Objetivos operativos → Corto plazo. Actividades concretas y medibles realizadas día a día."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Ejemplo: Estratégico: 'Expandir presencia en Latinoamérica'. Táctico: 'Aumentar ventas un 20% en Chile'. Operativo: 'Realizar 30 visitas comerciales por mes'."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Tipos de planes según su nivel",
+      "content": [
+        "Planes estratégicos (alta dirección).",
+        "Planes tácticos (gerencia media).",
+        "Planes operativos (supervisión y nivel operativo)."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Plan",
+      "content": "Documento o esquema que organiza qué se va a hacer, cómo se hará, quién será responsable y en qué plazos."
+    },
+
+    {
+      "type": "definition",
+      "term": "Programa",
+      "content": "Conjunto ordenado de actividades necesarias para lograr un objetivo específico, con cronograma y recursos asignados."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Plan vs Programa (diferencias clave)",
+      "content": [
+        "Plan: documento general que define qué, cómo y cuándo.",
+        "Programa: secuencia específica de actividades.",
+        "El plan precede al programa; el programa ejecuta el plan."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "En exámenes, la diferencia entre plan y programa es uno de los errores más frecuentes. El plan define; el programa ejecuta."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Proceso de planeamiento (paso a paso)",
+      "content": [
+        "1. Diagnóstico → Análisis interno y externo (FODA).",
+        "2. Establecimiento de objetivos → Qué se quiere lograr.",
+        "3. Formulación de estrategias → Caminos para llegar a los objetivos.",
+        "4. Definición de políticas → Criterios generales de acción.",
+        "5. Elaboración de planes y programas → Actividades concretas.",
+        "6. Presupuestación → Recursos necesarios.",
+        "7. Control y revisión → Corrección de desvíos mediante feedback."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "El planeamiento no es estático. Se revisa y ajusta continuamente según cambios en el ambiente interno y externo."
+    },
+
+    {
+      "type": "example",
+      "content": "Si un plan estratégico asumía estabilidad económica y ocurre una crisis, la organización debe revisar objetivos y estrategias para adaptarse al nuevo entorno."
+    }
+
+  ]
+}
+,
+{
+  "id": "tema4",
+  "title": "Decisiones (Simón, certeza, riesgo e incertidumbre)",
+  "blocks": [
+    {
+      "type": "text",
+      "content": "La toma de decisiones es una de las funciones fundamentales del proceso administrativo. Implica seleccionar una alternativa entre varias posibles para resolver un problema u oportunidad."
+    },
+    {
+      "type": "definition",
+      "term": "Decisión",
+      "content": "Elección de un curso de acción entre varias alternativas disponibles."
+    },
+    {
+      "type": "text",
+      "content": "Herbert Simon desarrolló un modelo racional limitado de toma de decisiones, reconociendo que las personas no pueden procesar toda la información disponible."
+    },
+    {
+      "type": "collapsible",
+      "title": "Modelo de Herbert Simon (Racionalidad Limitada)",
+      "content": [
+        "1. Inteligencia → Identificación y análisis del problema.",
+        "2. Diseño → Desarrollo de alternativas posibles.",
+        "3. Elección → Selección de la alternativa más satisfactoria.",
+        "La decisión no es perfectamente racional: está limitada por tiempo, información e inteligencia humana."
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Racionalidad limitada",
+      "content": "Las personas no buscan la mejor alternativa posible, sino una que sea suficientemente buena según sus limitaciones cognitivas y del entorno."
+    },
+    {
+      "type": "example",
+      "content": "Un gerente no analiza las 200 alternativas posibles de inversión, sino 3 o 4 que considera razonables."
+    },
+    {
+      "type": "collapsible",
+      "title": "Decisiones programadas vs. no programadas",
+      "content": [
+        "Programadas: repetitivas, rutinarias, con reglas o procedimientos estandarizados.",
+        "No programadas: nuevas, no estructuradas, requieren juicio y creatividad."
+      ]
+    },
+    {
+      "type": "example",
+      "content": "Aprobar un descuento habitual → decisión programada. Crear un plan para entrar a un nuevo mercado → decisión no programada."
+    },
+    {
+      "type": "text",
+      "content": "La toma de decisiones ocurre en diferentes condiciones: certeza, riesgo e incertidumbre. Cada una exige herramientas distintas."
+    },
+    {
+      "type": "definition",
+      "term": "Certeza",
+      "content": "El decisor conoce con seguridad los resultados de cada alternativa. No existe duda sobre las consecuencias."
+    },
+    {
+      "type": "definition",
+      "term": "Riesgo",
+      "content": "El decisor conoce las alternativas y puede estimar probabilidades de ocurrencia de cada resultado."
+    },
+    {
+      "type": "definition",
+      "term": "Incertidumbre",
+      "content": "No se conocen los resultados ni las probabilidades. El decisor debe usar criterios más conservadores o subjetivos."
+    },
+    {
+      "type": "collapsible",
+      "title": "Criterios de decisión bajo INCERTIDUMBRE",
+      "content": [
+        "• Criterio de Laplace: asume que todas las alternativas tienen igual probabilidad. Elige la opción con el mejor valor promedio.",
+        "• Criterio de Maximin (pessimista): se elige la alternativa cuyo peor resultado sea el mejor.",
+        "• Criterio de Maximax (optimista): se elige la alternativa con el mejor resultado posible.",
+        "• Criterio de Hurwicz: combina optimismo y pesimismo según un coeficiente sujeto α.",
+        "• Criterio de Savage (minimax arrepentimiento): minimiza el arrepentimiento potencial."
+      ]
+    },
+    {
+      "type": "collapsible",
+      "title": "Criterios de decisión bajo RIESGO",
+      "content": [
+        "• Valor esperado: multiplicar cada resultado por su probabilidad y elegir la alternativa con el mayor valor esperado.",
+        "• Variabilidad o desviación estándar: se usa cuando el riesgo es importante y se consideran opciones más estables.",
+        "• Árboles de decisión: se representan alternativas, probabilidades y valores esperados."
+      ]
+    },
+    {
+      "type": "interactive-table",
+      "title": "Decisiones bajo certeza – Tabla editable",
+      "headers": ["Alternativa", "Resultado conocido", "Costo", "Beneficio esperado"],
+      "rows": [
+        ["A", "Determinístico", "1000", "1500"],
+        ["B", "Determinístico", "1200", "2000"],
+        ["C", "Determinístico", "900", "1100"]
+      ]
+    },
+    {
+      "type": "interactive-table",
+      "title": "Matriz bajo riesgo – Estados, probabilidades y resultados",
+      "headers": ["Alternativa", "Estado del mundo", "Probabilidad", "Resultado"],
+      "rows": [
+        ["A", "Alta demanda", "0.6", "2500"],
+        ["A", "Baja demanda", "0.4", "800"],
+        ["B", "Alta demanda", "0.5", "3000"],
+        ["B", "Baja demanda", "0.5", "500"],
+        ["C", "Alta demanda", "0.7", "1500"],
+        ["C", "Baja demanda", "0.3", "900"]
+      ]
+    },
+    {
+      "type": "text",
+      "content": "El Valor Esperado (VE) se calcula multiplicando cada resultado por su probabilidad y sumando."
+    },
+    {
+      "type": "interactive-table",
+      "title": "Valor Esperado (editable)",
+      "headers": ["Alternativa", "Fórmula", "Valor esperado"],
+      "rows": [
+        ["A", "(0.6 × 2500) + (0.4 × 800)", "1880"],
+        ["B", "(0.5 × 3000) + (0.5 × 500)", "1750"],
+        ["C", "(0.7 × 1500) + (0.3 × 900)", "1320"]
+      ]
+    },
+    {
+      "type": "interactive-table",
+      "title": "Matriz de decisiones bajo incertidumbre (editable)",
+      "headers": ["Alternativa", "Escenario 1", "Escenario 2", "Escenario 3"],
+      "rows": [
+        ["A", "2000", "900", "1500"],
+        ["B", "3000", "500", "1200"],
+        ["C", "1800", "1100", "1400"]
+      ]
+    },
+    {
+      "type": "collapsible",
+      "title": "Criterio maximin (pesimista)",
+      "content": [
+        "El decisor elige la alternativa cuyo peor resultado es el mejor comparado con los demás.",
+        "Se enfoca en minimizar pérdidas en el peor escenario."
+      ]
+    },
+    {
+      "type": "interactive-table",
+      "title": "Criterio Maximin (editable)",
+      "headers": ["Alternativa", "Mínimo resultado", "Selección"],
+      "rows": [
+        ["A", "900", ""],
+        ["B", "500", ""],
+        ["C", "1100", "X"]
+      ]
+    },
+    {
+      "type": "collapsible",
+      "title": "Criterio maximax (optimista)",
+      "content": [
+        "El decisor elige la alternativa con el máximo resultado posible.",
+        "Supone el mejor escenario siempre."
+      ]
+    },
+    {
+      "type": "interactive-table",
+      "title": "Criterio Maximax (editable)",
+      "headers": ["Alternativa", "Máximo resultado", "Selección"],
+      "rows": [
+        ["A", "2000", ""],
+        ["B", "3000", "X"],
+        ["C", "1800", ""]
+      ]
+    },
+    {
+      "type": "collapsible",
+      "title": "Criterio de Laplace (equiprobabilidad)",
+      "content": [
+        "Se asume que todos los escenarios son igualmente probables.",
+        "El decisor promedia los resultados de cada alternativa."
+      ]
+    },
+    {
+      "type": "interactive-table",
+      "title": "Criterio Laplace (editable)",
+      "headers": ["Alternativa", "Fórmula", "Promedio", "Selección"],
+      "rows": [
+        ["A", "(2000 + 900 + 1500) / 3", "1467", ""],
+        ["B", "(3000 + 500 + 1200) / 3", "1567", "X"],
+        ["C", "(1800 + 1100 + 1400) / 3", "1433", ""]
+      ]
+    },
+    {
+      "type": "collapsible",
+      "title": "Criterio de Hurwicz (α optimismo)",
+      "content": [
+        "El decisor pondera el mejor y peor resultado según su nivel de optimismo.",
+        "Fórmula: α × (máximo) + (1 − α) × (mínimo).",
+        "0 ≤ α ≤ 1. Cuanto más alto es α, más optimista es el decisor."
+      ]
+    },
+    {
+      "type": "interactive-table",
+      "title": "Criterio de Hurwicz (editable, α configurable)",
+      "alpha": 0.6,
+      "headers": ["Alternativa", "Fórmula", "Índice Hurwicz", "Selección"],
+      "rows": [
+        ["A", "(0.6 × 2000) + (0.4 × 900)", "1560", ""],
+        ["B", "(0.6 × 3000) + (0.4 × 500)", "2000", "X"],
+        ["C", "(0.6 × 1800) + (0.4 × 1100)", "1520", ""]
+      ]
+    },
+    {
+      "type": "collapsible",
+      "title": "Criterio de minimax regret (Savage)",
+      "content": [
+        "Se construye una tabla de arrepentimiento comparando cada resultado con el mejor de cada escenario.",
+        "Luego se elige la alternativa cuyo máximo arrepentimiento es el menor.",
+        "Este criterio evita arrepentirse del peor error relativo."
+      ]
+    },
+    {
+      "type": "interactive-table",
+      "title": "Tabla de arrepentimiento (Regret) editable",
+      "headers": ["Alternativa", "Escenario 1", "Escenario 2", "Escenario 3", "Máximo arrepentimiento"],
+      "rows": [
+        ["A", "1000", "200", "0", "1000"],
+        ["B", "0", "600", "300", "600"],
+        ["C", "1200", "0", "100", "1200"]
+      ]
+    },
+    {
+      "type": "interactive-table",
+      "title": "Elección final según Minimax Regret",
+      "headers": ["Alternativa", "Máximo arrepentimiento", "Selección"],
+      "rows": [
+        ["A", "1000", ""],
+        ["B", "600", "X"],
+        ["C", "1200", ""]
+      ]
+    },
+    {
+      "type": "collapsible",
+      "title": "El proceso de decisión (modelo clásico)",
+      "content": [
+        "1. Identificación del problema.",
+        "2. Generación de alternativas.",
+        "3. Evaluación de alternativas.",
+        "4. Elección.",
+        "5. Implementación.",
+        "6. Evaluación de resultados (feedback)."
+      ]
+    },
+    {
+      "type": "text",
+      "content": "La toma de decisiones está estrechamente relacionada con el planeamiento y el control, ya que requiere información sobre el desempeño y el entorno."
+    },
+    {
+      "type": "warning",
+      "content": "Confusión común: Riesgo ≠ Incertidumbre. Con riesgo hay probabilidades; con incertidumbre NO las hay."
+    },
+    {
+      "type": "warning",
+      "content": "Laplace NO se usa cuando existen probabilidades conocidas. Bayes y valor esperado SÍ se usan cuando hay probabilidades."
+    },
+    {
+      "type": "text",
+      "content": "Cada criterio tiene su lógica y su filosofía de decisión. En la práctica, los gerentes pueden usar varios criterios en conjunto para fundamentar mejor sus elecciones. Las tablas interactivas permiten probar escenarios y ver cómo cambian las soluciones según supuestos y probabilidades."
+    }
+  ]
+}
+
+
+,
+{
+  "id": "tema5",
+  "title": "Diseño Organizacional: Mecanismos de Coordinación, Estandarización, Especialización y Descentralización",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "El diseño organizacional busca lograr consistencia interna (armonía entre sus elementos) y consistencia con la situación del entorno. Según cómo se seleccionen estos elementos, surgen configuraciones organizativas diferentes."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Mecanismos de Coordinación (Mintzberg)",
+      "content": [
+        "Las organizaciones deben coordinar el trabajo para que las tareas individuales generen resultados colectivos coherentes. Mintzberg identifica cinco mecanismos coordinadores:",
+        "1) Ajuste mutuo → Se coordina mediante comunicación informal.",
+        "2) Supervisión directa → Una persona dirige y controla el trabajo de otras.",
+        "3) Estandarización de procesos de trabajo → Las tareas están definidas y programadas.",
+        "4) Estandarización de resultados → Se especifican los outputs esperados.",
+        "5) Estandarización de destrezas → Se especifica la capacitación necesaria para ejecutar el trabajo.",
+        "",
+        "A medida que el trabajo se vuelve más complejo, la organización evoluciona desde el ajuste mutuo hacia supervisión directa o estandarización (procesos, resultados o destrezas), volviendo finalmente al ajuste mutuo en estructuras altamente innovadoras."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Tecnoestructura",
+      "content": "Analistas y especialistas que diseñan formas de estandarización dentro de la organización (procesos, output, capacitación)."
+    },
+
+    {
+      "type": "definition",
+      "term": "Staff de apoyo",
+      "content": "Unidades que brindan servicios indirectos a la organización, apoyando la operación sin producir directamente el output principal."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Especialización de tareas",
+      "content": [
+        "La especialización divide el trabajo en tareas más pequeñas. Puede ocurrir en dos dimensiones:",
+        "• Especialización horizontal → El trabajador realiza menos tareas, pero repetitivas; su opuesto es la ampliación horizontal.",
+        "• Especialización vertical → Separa la ejecución del trabajo de la toma de decisiones; su opuesto es la ampliación vertical.",
+        "",
+        "Especializar aumenta la repetición, facilitando la estandarización y el control, pero también genera problemas de coordinación.",
+        "",
+        "En la ampliación horizontal el trabajador asume más variedad de tareas, incluso intercambiándolas con colegas. Esto hace el trabajo más diverso.",
+        "",
+        "La especialización vertical asigna la toma de decisiones al nivel jerárquico superior; la ampliación vertical devuelve al trabajador parte de ese control."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Formalización del comportamiento",
+      "content": [
+        "Las organizaciones formalizan el comportamiento para reducir su variabilidad, hacerlo predecible y controlable.",
+        "Una estructura es burocrática en la medida en que su comportamiento es estandarizado.",
+        "",
+        "La formalización es más común en el núcleo operativo. A medida que se sube en la jerarquía, el trabajo se vuelve más dinámico y menos formalizado.",
+        "",
+        "La estandarización del comportamiento aparece en procesos, resultados o destrezas según el mecanismo coordinador elegido."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Capacitación y Adoctrinamiento",
+      "content": [
+        "El diseño del puesto también incluye los requisitos para ocuparlo:",
+        "• Capacitación → Se enseñan conocimientos y destrezas específicas del cargo.",
+        "• Adoctrinamiento → Se inculcan normas, valores e ideología de la organización.",
+        "",
+        "La capacitación es clave cuando las tareas son complejas y requieren conocimientos formales.",
+        "El adoctrinamiento es clave cuando los puestos son críticos, remotos o requieren fuerte adhesión a la cultura organizacional."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Descentralización",
+      "content": [
+        "La descentralización refiere a la distribución del poder de decisión, ya sea hacia niveles inferiores (vertical) o hacia especialistas laterales (horizontal).",
+        "",
+        "• Descentralización vertical → Delegación de autoridad desde la cumbre estratégica hacia la línea media.",
+        "• Descentralización horizontal → Distribución del poder entre expertos, analistas y staff.",
+        "",
+        "La descentralización selectiva (vertical y/o horizontal) favorece la coordinación por ajuste mutuo."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Tipos de Descentralización (Mintzberg)",
+      "content": [
+        "A → Centralización vertical y horizontal.",
+        "B → Descentralización horizontal limitada (selectiva). Coordinación por estandarización de procesos.",
+        "C → Descentralización vertical limitada (paralela). Divisiones con autonomía formal.",
+        "D → Descentralización vertical y horizontal selectiva.",
+        "E → Descentralización vertical y horizontal amplia. Predomina la estandarización de destrezas (Profesional)."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Burocracia Profesional",
+      "content": [
+        "Estructura donde los operadores realizan trabajos complejos y controlan directamente ese trabajo.",
+        "Se coordina principalmente mediante la estandarización de destrezas.",
+        "Característica de organizaciones como hospitales, universidades, estudios legales, etc."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "La Forma Divisional",
+      "content": [
+        "La estructura divisional agrupa la organización en divisiones semi-autónomas, cada una responsable de sus propios resultados.",
+        "",
+        "El gerente general de división es el principal responsable de la ganancia. La división recibe gran autonomía, pero el cuartel general coordina y controla mediante:",
+        "• Sistemas de control de desempeño.",
+        "• Supervisión directa cuando hay problemas.",
+        "• Adoctrinamiento para alinear objetivos divisionales con los de la corporación.",
+        "",
+        "El cuartel general no puede delegar todo el poder, porque dejaría de existir como ente coordinador. Por eso debe equilibrar autonomía con control.",
+        "",
+        "La Forma Divisional funciona mejor con burocracias mecánicas dentro de sus divisiones. La estandarización de productos es clave para mantener control y autonomía a la vez."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Adhocracia",
+      "content": [
+        "La Adhocracia es la estructura organizativa diseñada para la innovación en ambientes complejos y dinámicos.",
+        "Su mecanismo coordinador clave es el ajuste mutuo.",
+        "",
+        "Características principales:",
+        "• Estructura altamente orgánica, mínima formalización.",
+        "• Alta especialización horizontal basada en capacitación formal.",
+        "• Equipos multidisciplinarios formados por proyecto.",
+        "• Uso intensivo de dispositivos de enlace (integradores, coordinadores).",
+        "• Descentralización selectiva, vertical y horizontal.",
+        "",
+        "Los especialistas no pueden trabajar de manera aislada; deben amalgamar esfuerzos en grupos diversos, cambiantes y formados ad hoc.",
+        "",
+        "La Adhocracia utiliza una estructura matricial: combina agrupamiento funcional (para mantener experticia) con agrupamiento por mercado o proyecto (para innovar)."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Tipos de Adhocracia",
+      "content": [
+        "• Adhocracia Operativa → Innova directamente para sus clientes. Su salida depende de proyectos creativos. Ejemplo: consultoras.",
+        "",
+        "• Adhocracia Administrativa → Innova para sí misma. Su núcleo operativo puede ser truncado (automatizado, subcontratado o separado), mientras la parte administrativa actúa como estructura adhocrática."
+      ]
+    }
+
+  ]
+}
+
+,
+  {
+  "id": "tema6",
+  "title": "Estrategia: Matriz de Ansoff y Matriz BCG",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "La estrategia define la dirección y el alcance de la organización a largo plazo. Ansoff y la Matriz BCG son herramientas clásicas de análisis estratégico usadas para evaluar opciones de crecimiento y gestionar carteras de negocios."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Matriz de Ansoff — Estrategias de Crecimiento",
+      "content": [
+        "La Matriz de Ansoff propone 4 caminos estratégicos según mercados y productos:",
+        "1. Penetración de mercado → mismos productos, mismo mercado.",
+        "2. Desarrollo de mercado → mismos productos, nuevos mercados.",
+        "3. Desarrollo de producto → nuevos productos, mismo mercado.",
+        "4. Diversificación → nuevos productos y nuevos mercados."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Penetración de mercado",
+      "content": "Aumentar ventas en el mercado actual con los productos actuales. Busca mayor participación de mercado."
+    },
+
+    {
+      "type": "example",
+      "content": "Ejemplo: una empresa de gaseosas hace promociones para vender más dentro del mismo país."
+    },
+
+    {
+      "type": "definition",
+      "term": "Desarrollo de mercado",
+      "content": "Llevar los productos actuales a nuevos mercados geográficos o segmentos de clientes."
+    },
+
+    {
+      "type": "example",
+      "content": "Ejemplo: una cadena de comida rápida abre locales en un nuevo país."
+    },
+
+    {
+      "type": "definition",
+      "term": "Desarrollo de producto",
+      "content": "Crear nuevos productos para el mercado actual. Incrementa valor para clientes existentes."
+    },
+
+    {
+      "type": "example",
+      "content": "Ejemplo: una automotriz lanza un nuevo modelo para su mercado actual."
+    },
+
+    {
+      "type": "definition",
+      "term": "Diversificación",
+      "content": "Desarrollar nuevos productos para nuevos mercados. Es la estrategia más arriesgada."
+    },
+
+    {
+      "type": "example",
+      "content": "Ejemplo: Samsung pasa de electrodomésticos a tecnología móvil (en su momento)."
+    },
+
+    {
+      "type": "warning",
+      "content": "Error típico: creer que desarrollo de mercado es diversificación. La diversificación cambia producto Y mercado; el desarrollo de mercado solo cambia el mercado."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Relación riesgo–estrategia en Ansoff",
+      "content": [
+        "✔ Penetración → menor riesgo.",
+        "✔ Desarrollo de mercado → riesgo moderado.",
+        "✔ Desarrollo de producto → riesgo moderado-alto.",
+        "✔ Diversificación → mayor riesgo (desconocimiento doble)."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Matriz BCG — Boston Consulting Group",
+      "content": [
+        "BCG clasifica unidades de negocio según:",
+        "• Participación relativa de mercado (alta/baja).",
+        "• Crecimiento del mercado (alto/bajo).",
+        "",
+        "Objetivo: asignar recursos y evaluar el portafolio de negocios."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Estrella (Star)",
+      "content": "Alta participación, alto crecimiento. Generan ingresos, pero requieren inversión fuerte para mantener su posición."
+    },
+
+    {
+      "type": "definition",
+      "term": "Vaca lechera (Cash Cow)",
+      "content": "Alta participación, bajo crecimiento. Generan mucho flujo de caja con baja inversión. Financian otras unidades."
+    },
+
+    {
+      "type": "definition",
+      "term": "Interrogante (Question Mark)",
+      "content": "Baja participación, alto crecimiento. Requieren inversión alta y pueden transformarse en estrella o en perro."
+    },
+
+    {
+      "type": "definition",
+      "term": "Perro (Dog)",
+      "content": "Baja participación, bajo crecimiento. Poca rentabilidad; se recomienda desinvertir o mantener con mínima inversión."
+    },
+
+    {
+      "type": "example",
+      "content": "Una unidad de negocios líder en un mercado estable (por ejemplo, una marca clásica de bebidas) es típicamente una 'vaca lechera'."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Relación entre BCG y estructuras organizacionales",
+      "content": [
+        "La matriz BCG se utiliza especialmente en organizaciones con estructura divisional.",
+        "Cada unidad de negocio estratégica (SBU) se gestiona de forma semiautónoma.",
+        "La alta dirección asigna recursos según la posición de cada SBU en la matriz."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "No confundir la matriz BCG con análisis financiero clásico. Su foco está en la gestión del portafolio de negocios a nivel corporativo."
+    },
+
+    {
+      "type": "text",
+      "content": "Ambas herramientas (Ansoff y BCG) ayudan a alinear estrategias de crecimiento con decisiones sobre inversión y asignación de recursos."
+    }
+
+  ]
+}
+,
+  {
+  "id": "tema7",
+  "title": "Dispositivos de Enlace (Mintzberg)",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "Los dispositivos de enlace son mecanismos que permiten coordinar unidades, departamentos y personas cuando la estructura formal no es suficiente. Mintzberg los propone para mejorar la comunicación y reducir la fragmentación entre áreas."
+    },
+
+    {
+      "type": "definition",
+      "term": "Dispositivos de enlace",
+      "content": "Mecanismos formales e informales que facilitan la coordinación horizontal entre partes de la organización."
+    },
+
+    {
+      "type": "text",
+      "content": "Son esenciales en estructuras complejas, especialmente cuando el trabajo requiere cooperación entre diferentes funciones o especialidades."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Roles de enlace (Liaison Roles)",
+      "content": [
+        "Una persona actúa como 'puente' entre dos unidades.",
+        "No tiene autoridad formal sobre las áreas a las que conecta.",
+        "Facilita el flujo de información y la resolución de problemas.",
+        "Se usa cuando la interdependencia es moderada."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Un coordinador de marketing que actúa como nexo entre diseño y ventas."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Grupos de trabajo o equipos temporales",
+      "content": [
+        "Equipos formados para resolver un problema específico.",
+        "Disuelven una vez cumplida la tarea.",
+        "No reemplazan la estructura formal, sino que la complementan."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Un equipo creado por un mes para resolver una caída en la calidad de producción."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Equipos permanentes (Comités operativos)",
+      "content": [
+        "Grupos estables que se reúnen periódicamente.",
+        "Coordinan áreas con alto nivel de interdependencia (ej.: logística + ventas).",
+        "Ayudan a estandarizar decisiones constantes entre áreas."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Integradores o Gerentes de Enlace",
+      "content": [
+        "Persona o equipo responsable de integrar tareas entre departamentos.",
+        "Tienen mayor autoridad que un rol de enlace simple.",
+        "No pertenecen totalmente a ningún departamento; su función es coordinar.",
+        "Muy usados en empresas matriciales."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "No confundir integradores con jefes funcionales: los integradores coordinan, pero no son responsables jerárquicos del personal."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Gerencias de Proyecto (Project Management)",
+      "content": [
+        "Se asigna un gerente de proyecto con autoridad para coordinar recursos y actividades.",
+        "Mezcla funciones de varias áreas.",
+        "Muy útil para desarrollar productos, construir obras, implementar sistemas."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Un gerente de proyecto de software coordina programadores, diseñadores, testers y marketing."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Comités",
+      "content": [
+        "Órganos permanentes o temporales para coordinar decisiones entre áreas.",
+        "Pueden ser consultivos o decisorios.",
+        "Ejemplos: comité de inversiones, comité de crisis."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "Error típico: pensar que los comités siempre deciden. Muchos solo asesoran."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "¿Cuándo se necesitan dispositivos de enlace?",
+      "content": [
+        "Cuando la estructura funcional genera silos o aislamiento entre áreas.",
+        "Cuando se requiere cooperación transversal para proyectos.",
+        "Cuando la innovación depende de múltiples especialidades.",
+        "Cuando la coordinación vertical (jerarquía) no es suficiente."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "En resumen, los dispositivos de enlace son herramientas clave para las organizaciones modernas, que necesitan flexibilidad y coordinación transversal para funcionar en entornos dinámicos."
+    }
+
+  ]
+}
+,
+  {
+  "id": "tema8",
+  "title": "Cultura y Ética organizacional",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "La cultura organizacional es el conjunto de valores, creencias, normas y formas de actuar que comparten los miembros de una organización. Influye en el comportamiento, las decisiones y la forma en que se trabaja."
+    },
+
+    {
+      "type": "definition",
+      "term": "Cultura organizacional",
+      "content": "Sistema compartido de significados que distingue a una organización de otra. Determina 'cómo se hacen las cosas aquí'."
+    },
+
+    {
+      "type": "text",
+      "content": "La cultura actúa como un mecanismo de coordinación y control informal, guiando comportamientos sin necesidad de reglas explícitas."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Funciones de la cultura organizacional",
+      "content": [
+        "Define límites entre la organización y su entorno.",
+        "Genera identidad para los miembros.",
+        "Facilita el compromiso y alineamiento.",
+        "Guía el comportamiento diario.",
+        "Reduce la incertidumbre proporcionando normas compartidas."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Niveles de la cultura (Schein)",
+      "content": [
+        "• **Artefactos** → Lo visible: arquitectura, vestimenta, rituales, lenguaje.",
+        "• **Valores declarados** → Estrategias, objetivos, valores que la organización dice respetar.",
+        "• **Supuestos básicos** → Creencias profundas, inconscientes y difíciles de cambiar (nivel más importante)."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Una empresa que valora la innovación puede tener oficinas abiertas (artefacto), promover autonomía (valor) y asumir que el error es parte del aprendizaje (supuesto básico)."
+    },
+
+    {
+      "type": "warning",
+      "content": "Los artefactos NO son la cultura completa; solo representan su capa más superficial."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Subculturas dentro de la organización",
+      "content": [
+        "Aparecen en grandes organizaciones con múltiples departamentos o profesiones.",
+        "Pueden apoyar o contradecir la cultura dominante.",
+        "Ejemplo: cultura del departamento de ventas vs. cultura de ingeniería."
+      ]
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Fuerte vs. débil cultura",
+      "content": [
+        "Cultura fuerte: valores ampliamente compartidos y profundamente arraigados.",
+        "Cultura débil: valores difusos, inconsistentes o contradichos.",
+        "La cultura fuerte puede mejorar la cohesión, pero reducir la flexibilidad ante cambios."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Ética organizacional",
+      "content": "Conjunto de principios y valores que guían las decisiones y comportamientos dentro de una organización."
+    },
+
+    {
+      "type": "text",
+      "content": "La ética influye en cómo se resuelven dilemas, cómo se trata a clientes y proveedores, y cómo se manejan los recursos."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Fuentes de la ética organizacional",
+      "content": [
+        "Ética individual (valores personales).",
+        "Ética profesional (normas de la profesión).",
+        "Ética social (normas culturales de la sociedad).",
+        "Ética organizacional (código de la empresa)."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Código de ética",
+      "content": "Declaración formal de valores, principios y normas que la organización espera que sigan sus miembros."
+    },
+
+    {
+      "type": "example",
+      "content": "Un código de ética puede prohibir aceptar regalos de proveedores para evitar conflictos de interés."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Responsabilidad Social Empresaria (RSE)",
+      "content": [
+        "Responsabilidad económica → ser rentable.",
+        "Responsabilidad legal → cumplir leyes.",
+        "Responsabilidad ética → actuar correctamente más allá de la ley.",
+        "Responsabilidad filantrópica → contribuir al bienestar social."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "RSE: una empresa que reduce su impacto ambiental, apoya comunidades locales y tiene políticas justas de empleo."
+    },
+
+    {
+      "type": "warning",
+      "content": "No confundir RSE con acciones de marketing: la RSE implica compromiso real y sostenido."
+    },
+
+    {
+      "type": "text",
+      "content": "Una cultura sólida y una ética bien definida fortalecen la identidad de la organización, mejoran la confianza interna y externa y facilitan la toma de decisiones coherente."
+    }
+
+  ]
+}
+,
+  {
+  "id": "tema9",
+  "title": "Caso Jan Carlzon – SAS (Empowerment y orientación al cliente)",
+  "blocks": [
+
+    {
+      "type": "text",
+      "content": "El caso de Jan Carlzon (Scandinavian Airlines System, SAS) es uno de los ejemplos más famosos de transformación organizacional. Enfrentó una empresa burocrática, con baja calidad de servicio y orientación interna, y la transformó en un modelo de orientación al cliente mediante empowerment, descentralización y liderazgo claro."
+    },
+
+    {
+      "type": "definition",
+      "term": "Momentos de la verdad",
+      "content": "Instantes breves en los que un cliente interactúa con la empresa. Para Carlzon, ahí se define la percepción total del servicio."
+    },
+
+    {
+      "type": "text",
+      "content": "Carlzon argumentaba que las empresas de servicios se construyen en cientos de pequeños encuentros entre empleados y clientes. Mejorarlos requería empoderar a los empleados que están en primera línea."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Problemas iniciales de SAS antes de Carlzon",
+      "content": [
+        "Estructura rígida y altamente burocrática.",
+        "Decisiones centralizadas y lentas.",
+        "Falta de autonomía para resolver problemas del cliente.",
+        "Falta de comunicación entre niveles jerárquicos.",
+        "Baja moral del personal y desmotivación.",
+        "Clientes insatisfechos por tiempos de espera y mal servicio."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Empowerment",
+      "content": "Proceso mediante el cual los empleados reciben autoridad, información y autonomía para tomar decisiones que beneficien al cliente."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Principios de la transformación de Carlzon",
+      "content": [
+        "Poner al cliente en el centro de todas las decisiones.",
+        "Empoderar a los empleados de primera línea.",
+        "Descentralizar la toma de decisiones.",
+        "Eliminar trámites y capas jerárquicas que no agregan valor.",
+        "Comunicación clara y constante.",
+        "Liderazgo orientado a dar soporte, no a controlar.",
+        "Cultura basada en la confianza y no en el miedo."
+      ]
+    },
+
+    {
+      "type": "example",
+      "content": "Carlzon permitió que empleados de mostrador pudieran compensar a un cliente en minutos sin pedir autorización a múltiples supervisores."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Acciones concretas implementadas por Carlzon",
+      "content": [
+        "Reducción de niveles jerárquicos para acelerar decisiones.",
+        "Capacitación en servicio al cliente para todo el personal.",
+        "Información transparente compartida entre unidades.",
+        "Sistemas de apoyo para decisiones rápidas (procedimientos simples).",
+        "Cambio del rol de los gerentes: de controladores a facilitadores.",
+        "Enfoque obsesivo en la puntualidad y la experiencia del pasajero."
+      ]
+    },
+
+    {
+      "type": "definition",
+      "term": "Gerente facilitador",
+      "content": "Líder que elimina obstáculos, apoya a su equipo y sostiene el empowerment, en lugar de controlar cada decisión."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Resultados obtenidos por SAS",
+      "content": [
+        "Servicio al cliente altamente mejorado.",
+        "Incremento significativo en satisfacción del pasajero.",
+        "Recuperación financiera en pocos años.",
+        "Reputación internacional como aerolínea modelo.",
+        "Organización más ágil y motivada."
+      ]
+    },
+
+    {
+      "type": "warning",
+      "content": "El empowerment no funciona sin: 1) capacitación adecuada, 2) información disponible, 3) confianza real, 4) procesos simples."
+    },
+
+    {
+      "type": "collapsible",
+      "title": "Lecciones del caso SAS",
+      "content": [
+        "La calidad del servicio depende de quienes están cara a cara con el cliente.",
+        "La burocracia destruye la capacidad de respuesta.",
+        "El empowerment solo funciona si la estructura lo sostiene.",
+        "La cultura debe alinearse con los valores de autonomía y responsabilidad.",
+        "Los líderes deben comunicar visión constantemente.",
+        "La descentralización debe ir acompañada de límites claros y criterios compartidos."
+      ]
+    },
+
+    {
+      "type": "text",
+      "content": "El caso Carlzon/SAS se estudia como ejemplo clásico de cómo transformar organizaciones desde el cliente hacia adentro, cambiando estructura, cultura y liderazgo simultáneamente."
+    }
+
+  ]
+}
+
+
+]
